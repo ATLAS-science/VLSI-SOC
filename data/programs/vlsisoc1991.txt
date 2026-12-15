@@ -1,0 +1,55 @@
+# VLSI-SoC 1991
+# source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/1991)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Regularly Structured 54-bit Modified-Wallace-Tree Multiplier | Takao Sato {Takao Sato Dblphjxegbc}; Masao Nakajima {Masao Nakajima Dblpcbaxeffe}; Takao Sukemura {Takao Sukemura Dblpdjgxehjj}; Gensuke Goto {Gensuke Goto Dblpbbixbhjc}
+OCAPI: A Prototype for High Precision Arithmetic | Alain Guyot {Alain Guyot Dblpjgxejai}; Y. Kusumaputri {Y. Kusumaputri Dblpajxbeef}
+Design of a Highly Pipelined 2nd Order IIR Filter Chip | O. C. McNally {O. C. McNally Dblpgcxgfac}; John V. McCanny {John V. McCanny Dblpcdxfib}; Roger F. Woods {Roger F. Woods Dblpwxrogerwoods}
+Design of a Fully Parallel Viterbi Decoder | Jens Sparsø {Jens Sparsø Dblpecxcfia}; Steen Pedersen {Steen Pedersen Dblpjexdadc}; Erik Paaske {Erik Paaske Dblpdfxgejh}
+Pipelined BIT-Serial SYNthesis of Digital Filerting Algorithms | R. Nagalla {R. Nagalla Dblpdjxbebj}; Laurence E. Turner {Laurence E. Turner Dblphixdhec}
+Symbolic Model Checking with Partitioned Transistion Relations | Jerry R. Burch {Jerry R. Burch Dblpiexbaad}; Edmund M. Clarke {Edmund M. Clarke Dblpcxedmundmclarke}; David E. Long {David E. Long Dblpcfxbjcf}
+Integration of Formal Methods with System Design | Eleanor M. Mayger {Eleanor M. Mayger Dblpfixefg}; Michael P. Fourman {Michael P. Fourman Dblpjjxhj}
+Deriving Bit-Serial Circuits in Ruby | Geraint Jones {Geraint Jones Dblpaexdjje}; Mary Sheeran {Mary Sheeran Dblpegxgbje}
+Structure in Hardware Proofs: First Steps Towards Automation in a Higher-Order Environment | Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}; Ramayya Kumar {Ramayya Kumar Dblpchxggji}; Thomas Kropf {Thomas Kropf Dblpijxggde}
+DOMINO: Deterministic Placement Improvement with Hill-Climbing Capabilities | Konrad Doll {Konrad Doll Dblphixcecd}; Frank M. Johannes {Frank M. Johannes Dblpahxgeje}; Georg Sigl {Georg Sigl Dblpijxegcb}
+A Flow-Oriented Approach to the Placement of Boolean Networks | Stefan Mayrhofer {Stefan Mayrhofer Dblpffxejfd}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Ulrich Lauther {Ulrich Lauther Dblpbgxeged}
+Bounds on Net Delays for Physical Design of Fast Circuits | Habib Youssef {Habib Youssef Dblpdcxgbic}; Rung-Bin Lin {Rung-Bin Lin Dblpchxbfab}; Eugene Shragowitz {Eugene Shragowitz Dblpfjxefb}
+Area Minimisation of IC Power/Ground Nets by Topology Optimisation | Karl-Heinz Erhard {Karl-Heinz Erhard Dblpegxeifa}; Frank M. Johannes {Frank M. Johannes Dblpahxgeje}
+On Distributed Logic Simulation Using Time Warp | Herbert Bauer {Herbert Bauer Dblpdfxehhe}; Christian Sporrer {Christian Sporrer Dblphexdhjh}; Thomas H. Krodel {Thomas H. Krodel Dblpifxbgjb}
+An Integrated Environment for the Design and Simulation of Self-Timed Systems | Erik Brunvand {Erik Brunvand Dblpjfxchih}; M. Starkey {M. Starkey Dblpadxchih}
+A General Purpose Network Solving System | Tom J. Kazmierski {Tom J. Kazmierski Dblpgbxccjf}; Andrew D. Brown {Andrew D. Brown Dblpeexfjia}; Ken G. Nichols {Ken G. Nichols Dblphcxcgdf}; Mark Zwolinski {Mark Zwolinski Dblpjjxcdha}
+On-Chip CMOS Sensors for VLSI Imaging Systems | Peter B. Denyer {Peter B. Denyer Dblpbbxfci}; David Renshaw {David Renshaw Dblpccxbccfyb}; Gouyu Wang {Gouyu Wang Dblpbexdggd}; Ming Ying Lu {Ming Ying Lu Dblpbfxegf}; Stuart Anderson {Stuart Anderson Dblpbgxdjh}
+A Customizable Neural Processor for Distributed Neural Network | J. Quali {J. Quali Dblpfgxfedg}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}; P. Y. Alla {P. Y. Alla Dblpcgxeaag}; Jacques Trilhe {Jacques Trilhe Dblpgdxbaaj}; Laurent Masse-Navette {Laurent Masse-Navette Dblpbedxegbc}
+A VLSI Module for Analog Adaptive Neural Architectures | Daniele D. Caviglia {Daniele D. Caviglia Dblpjexdjff}; Maurizio Valle {Maurizio Valle Dblpggxdjbj}; Giacomo M. Bisio {Giacomo M. Bisio Dblpibxcjgf}
+Has CAD for VLSI Reached a Dead End? | A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+Partitioning-Based Allocation of Dedicated Data-Paths in the Architectural Synthesis for High Throughput Applications | Werner Geurts {Werner Geurts Dblpbixhadi}; Stefaan Note {Stefaan Note Dblpbaxfecd}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+A New Approach to Multiplexer Minimisation in the CALLAS Synthesis Environment | Norbert Wehn {Norbert Wehn Dblpeixgjia}; Jörg Biesenack {Jörg Biesenack Dblpcfaxdggg}; Michael Pilsl {Michael Pilsl Dblpifxbeie}
+Meta VHDL for Higher Level Controller Modeling and Synthesis | Ahmed Amine Jerraya {Ahmed Amine Jerraya Dblpcgxdcd}; Pierre G. Paulin {Pierre G. Paulin Dblpcfxgjdc}; Simon Curry {Simon Curry Dblphhxbjdc}
+Towards a Formal Model of VLSI Systems Compativle with VHDL | Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}; Timothy J. McBrayer {Timothy J. McBrayer Dblpjhxbhj}; David Sims {David Sims Dblpaixhab}
+Hardware Design Using CASE Tools | Wolfgang Glunz {Wolfgang Glunz Dblpjdxdicg}; Gerd Venzl {Gerd Venzl Dblpcjxebb}
+A VLSI System Design for the Control of High Performance Combustion Engines | Andreas Laudenbach {Andreas Laudenbach Dblpahxbieg}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; Norbert Wehn {Norbert Wehn Dblpeixgjia}
+A Fully Integrated Systolic Spelling Co-Processor | Patrice Frison {Patrice Frison Dblpgexdffa}; Dominique Lavenier {Dominique Lavenier Dblphjxbedf}
+Parallel Architecture and VLSI Implementation of a 80MHz 2D-DCT 80 MHz 2D-DCT/ICDT Processor | Wolfram Liebsch {Wolfram Liebsch Dblpbixejbf}; K. Boettcher {K. Boettcher Dblpjgxeaga}
+Exact Redundant State Registers Removal Based on Binary Decision Diagrams | Bill Lin {Bill Lin Dblplxbilllin}; A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+Resources Restricted Global Scheduling | P. F. Yeung {P. F. Yeung Dblpdcxdfda}; D. J. Rees {D. J. Rees Dblpbaxgdeh}
+Synthesis of Intermediate Memories needed for the Data Supply to Processor Arrays | Mirjam Schönfeld {Mirjam Schönfeld Dblpccxddeh}; Markus Schwiegershausen {Markus Schwiegershausen Dblpacxbefc}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
+Workspace and Methodology Management in the Octtools Environment | Marina Zanella {Marina Zanella Dblpcdxfgf}; Paolo Gubian {Paolo Gubian Dblpgixbjjg}
+Single-Level Wiring for CMOS Functional Cells | Jan Madsen {Jan Madsen Dblpmxjanmadsen}
+An Over-the-Cell Channel Router | Ravi R. Pai {Ravi R. Pai Dblpihxgggi}; S. S. S. P. Rao {S. S. S. P. Rao Dblpcjxehhc}
+Switchbox Routing by Pattern Matching | M. Starkey {M. Starkey Dblpadxchih}; Tony M. Carter {Tony M. Carter Dblpcxtonymcarter}
+GPFP: A SIMD PE for Higher VLSI Densities | Donald F. Beal {Donald F. Beal Dblpfgxfjec}; Costas Lambrinoudakis {Costas Lambrinoudakis Dblpbgxghhj}
+Input/Output Design for VLSI Array Architectures | Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}; Louis L. Scharf {Louis L. Scharf Dblpdjxceeh}
+Comparing Transformation Schemes for VLSI Array Processor Design - A Case Study | Anders Færgemand Nielsen {Anders Færgemand Nielsen Dblpdaxcbfb}; Poul Martin Rands Jensen {Poul Martin Rands Jensen Dblpdcxcjbf}; Kallol Kumar Bagchi {Kallol Kumar Bagchi Dblpaexeeje}; Ole Olsen {Ole Olsen Dblpicxdfid}
+A New Chip Architecture for VLSIs - Optical Coupled 3D Common Memory and Optical Interconnections | Mitsumasa Koyanagi {Mitsumasa Koyanagi Dblpbcxfieh}
+Pass-Transistor Self-Clocked Asynchronous Sequential Circuits | Farhad Aghdasi {Farhad Aghdasi Dblpacxeceg}
+Theoretical and Practical Issues in CMOS Wave Pipelining | C. Thomas Gray {C. Thomas Gray Dblpejxcbbc}; Thomas A. Hughes {Thomas A. Hughes Dblpfixgibc}; Sanjay Arora {Sanjay Arora Dblpcdxfei}; Wentai Liu {Wentai Liu Dblpjhxcehg}; Ralph K. Cavin III {Ralph K. Cavin III Dblpbfxcea}
+Automatic Interfacing of Synchronous Modules to an Asynchronous Environment | Naser Awad {Naser Awad Dblpgfxdfib}; David R. Smith {David R. Smith Dblpafxcfih}
+How to Compare Analog Results | Bernhard Klaassen {Bernhard Klaassen Dblpbixeibf}
+Application of Scan-Based DFT Methodology for Detecting Static and Timing Failures in VLSI Components | Bulent I. Dervisoglu {Bulent I. Dervisoglu Dblpbexcddi}; Gayvin E. Stong {Gayvin E. Stong Dblpfjxdifa}
+Identification and Resynthesis of Pipelines in Sequential Networks | Sujit Dey {Sujit Dey Dblpdxsujitdey}; Franc Brglez {Franc Brglez Dblpfdxbdgg}; Gershon Kedem {Gershon Kedem Dblpfdxgehb}
+Hierarchical Retiming Including Pipelining | Albert van der Werf {Albert van der Werf Dblpbexgjhf}; B. T. McSweeney {B. T. McSweeney Dblpigxbahh}; Jef L. van Meerbergen {Jef L. van Meerbergen Dblpbjxeeeg}; Paul E. R. Lippens {Paul E. R. Lippens Dblpijxecga}; Wim F. J. Verhaegh {Wim F. J. Verhaegh Dblpibxcdjj}
+Preserving Don't Care Conditions During Retiming | Ellen Sentovich {Ellen Sentovich Dblpsxellensentovich}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}
+A Fault Tolerant and High Speed Instruction Systolic Array | Manfred Schimmler {Manfred Schimmler Dblpbexghg}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+A Reconfigurable Fault Tolerant Module Approach to the Reliability Enhancement for Mesh Connected Processor Arrays | Guoning Liao {Guoning Liao Dblpgexdd}
+The WASP 2 Wafer Scale Integration Demonstrator | Ian P. Jalowiecki {Ian P. Jalowiecki Dblpfexddcg}; Stephen J. Hedge {Stephen J. Hedge Dblpffxfjci}

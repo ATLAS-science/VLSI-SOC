@@ -1,0 +1,41 @@
+# VLSI-SoC 1993
+# source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/1993)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The single chip system era | Joseph Borel {Joseph Borel Dblpiaxfbba}; J. Monnier {J. Monnier Dblphcxeaai}; Gérard Matheron {Gérard Matheron Dblpcggxbfid}
+Post-placement technology mapping | Daniel R. Brasen {Daniel R. Brasen Dblpddxhace}; Arnold Ginetti {Arnold Ginetti Dblpdbxbgfg}
+Optimal layout recycling based on graph theoretic linear programming approach | Yuji Shigehiro {Yuji Shigehiro Dblpdexdacb}; Takashi Nagata {Takashi Nagata Dblpdixcjea}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}; Takashi Kambe {Takashi Kambe Dblphcxgghd}
+A family of module generators for the layout synthesis of I/O buffers | Kim-Minh Nguyen {Kim-Minh Nguyen Dblpfbxbdfe}; Martin C. Lefebvre {Martin C. Lefebvre Dblpjbxgfbe}
+A 45° compaction algorithm handling overconstraints | Lorenz Ladage {Lorenz Ladage Dblpaixcfca}; Georg Lodde {Georg Lodde Dblpjgxcdba}
+Personal Communicators: A better way to stay in touch | Hermann Hauser {Hermann Hauser Dblpahxfcjf}
+Design of a GaAs redundant divider | Imed Moussa {Imed Moussa Dblpdgxbda}; Ali Skaf {Ali Skaf Dblpjaxeacc}; Alain Guyot {Alain Guyot Dblpjgxejai}
+An ASIC array architecture for the DITPOS algorithm | Poul Martin Rands Jensen {Poul Martin Rands Jensen Dblpdcxcjbf}
+Performance of object caching for object-oriented systems | J. Morris Chang {J. Morris Chang Dblpdaxdjie}; Edward F. Gehringer {Edward F. Gehringer Dblpbjxeeeh}
+A VLSI circuit for on-line polynominal computing: Application to exponential, trigonometric and hyperbolic functions | Ali Skaf {Ali Skaf Dblpjaxeacc}; Jean-Claude Bajard {Jean-Claude Bajard Dblphbxfha}; Alain Guyot {Alain Guyot Dblpjgxejai}; Jean-Michel Muller {Jean-Michel Muller Dblpcgxfbbd}
+Self-parity cominational circuits for self-testing, concurrent fault detection and parity scan design | Michael Gössel {Michael Gössel Dblphaxddah}; Egor S. Sogomonyan {Egor S. Sogomonyan Dblpeaxfbad}
+Partitioning and hierarchical description of self-testable designs | Albrecht P. Stroele {Albrecht P. Stroele Dblpfdxffeg}
+Test of single fault tolerant controllers in VLSI circuits | Régis Leveugle {Régis Leveugle Dblpafxcgjg}
+A C-testable parallel multiplier using differential cascode voltage switch (DDVS) logic | W. A. J. Waller {W. A. J. Waller Dblpggxgedh}; S. M. Aziz {S. M. Aziz Dblpbhxcjh}
+Opportunities for integrating early-vision computation algorithms and VLSI technology to the development of smart sensors | D. Poussart {D. Poussart Dblpgbxehcb}
+Single board image processing unit for vehicle guidance | Jörg Schönfeld {Jörg Schönfeld Dblpbjhxjhfa}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
+Implementation of the volume rendering algorithm using a low-power design-style | Jaap Smit {Jaap Smit Dblpiexcfjh}; Mark J. Bentum {Mark J. Bentum Dblpjhxfg}; Martin M. Samsom {Martin M. Samsom Dblpdaxgcci}
+Design of a dedicated neural network on silicon: application to optical character recognition | D. Jacquet {D. Jacquet Dblpdfxbbac}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+ARM6: Processor design for high performance at low power | Mike Muller {Mike Muller Dblpahxcbdi}
+A new method for retiming multi-functional processing units | Albert van der Werf {Albert van der Werf Dblpbexgjhf}; Emile H. L. Aarts {Emile H. L. Aarts Dblpjfxdda}; E. W. Heijnen {E. W. Heijnen Dblpibxgca}; Jef L. van Meerbergen {Jef L. van Meerbergen Dblpbjxeeeg}; Wim F. J. Verhaegh {Wim F. J. Verhaegh Dblpibxcdjj}; Paul E. R. Lippens {Paul E. R. Lippens Dblpijxecga}
+A transformational approach to asynchronous high-level synthesis | Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Venkatesh Akella {Venkatesh Akella Dblpaxvenkateshakella}
+A micropipelined ARM | Stephen B. Furber {Stephen B. Furber Dblpfxstephenbfurber}; Paul Day {Paul Day Dblpifxcdcj}; Jim D. Garside {Jim D. Garside Dblpgaxegga}; N. C. Paver {N. C. Paver Dblppxncpaver}; John V. Woods {John V. Woods Dblpccxbcef}
+A high performance RISC microprocessor | F. Poirier {F. Poirier Dblpfcxeca}; Jean-Claude Heudin {Jean-Claude Heudin Dblpdcxgcai}; M. Belleville {M. Belleville Dblpifxfhbe}; C. Jaffard {C. Jaffard Dblpjgxfigi}
+Probabilistic power consumption estimation in digital circuits | Wolfgang Röthig {Wolfgang Röthig Dblpchxefgi}; Elmar U. K. Melcher {Elmar U. K. Melcher Dblpgaxghdc}; Michel Dana {Michel Dana Dblpigxcgbh}
+Solving the partial differential equations of transmission lines with wave digital filters | Maximilian Erbar {Maximilian Erbar Dblpgexbjhi}; Ingo Könenkamp {Ingo Könenkamp Dblpiexefia}; Ernst-Helmut Horneber {Ernst-Helmut Horneber Dblpefxeid}
+Parallel harmonic balance | M. Schneider {M. Schneider Dblpgjxfjeg}; Utz Wever {Utz Wever Dblpiexfec}; Qinghua Zheng {Qinghua Zheng Dblpdcxbifi}
+Estimating lower hardware bounds in high-level synthesis | Norbert Wehn {Norbert Wehn Dblpeixgjia}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; C. Vielhauer {C. Vielhauer Dblpdhxcjcf}
+Ultra high speed CMOS design | Christer Svensson {Christer Svensson Dblpsxchristersvensson}; Jiren Yuan {Jiren Yuan Dblpfdxfjdd}
+The implementation of a MCM associative string processor | Claus M. Habiger {Claus M. Habiger Dblpgjxbdaa}; Ian P. Jalowiecki {Ian P. Jalowiecki Dblpfexddcg}
+Superconductive interconnections in multi-chip modules | Bertrand Cabon {Bertrand Cabon Dblpjbxefg}; T. V. Dinh {T. V. Dinh Dblpfdxedi}; J. Chilo {J. Chilo Dblpicxcbcf}
+A multilayer channel router based on optimal multilayer net assignment | Mikiko Sode Tanaka {Mikiko Sode Tanaka Dblpaaxdcch}; Masaki Ishikawa {Masaki Ishikawa Dblpjhxebjj}
+The chaos router chip: design and implementation of an adaptive router | Kevin Bolding {Kevin Bolding Dblpiaxgjd}; Sen-Ching S. Cheung {Sen-Ching S. Cheung Dblpcxsenchingscheung}; Sung-Eun Choi {Sung-Eun Choi Dblpffxecif}; Carl Ebeling {Carl Ebeling Dblpexcarlebeling}; Soha Hassoun {Soha Hassoun Dblpicxefa}; Ton Anh Ngo {Ton Anh Ngo Dblpnxtonanhngo}; Robert Wille {Robert Wille Dblpjixbhee}
+A new performance-driven global routing algorithm for gate array | Tianxiong Xue {Tianxiong Xue Dblpfgxdgej}; Takashi Fujii {Takashi Fujii Dblpedxgbj}; Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}
+Circuit simulation for large interconnected IC networks | Shen Lin {Shen Lin Dblphcxfjbbyb}; Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}
+Bondgraph execution as a new algorithm for circuit simulation | Markus Müller {Markus Müller Dblpjixgibi}
+Adaptive checkpoint intervals in an optimistically synchronised parallel digital system simulator | Avinash C. Palaniswamy {Avinash C. Palaniswamy Dblpagxgadh}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}

@@ -1,0 +1,50 @@
+# All VLSI-SoC meetings. The conference began as "VLSI", the conference of IFIP Working Group 10.5, held every
+# two years from 1981 (VLSI 81, Edinburgh) to 1999 (VLSI 99, Lisbon). From 2001 it is called VLSI-SoC, and from 2005
+# it is held every year. The count runs on: VLSI 99 = 10th, VLSI-SoC 2003 = 12th, 2012 = 20th, 2026 = 34th
+# (n = year - 1992 from 2005). The old name is written in brackets after the place.
+# Dates and places: the dblp records of the proceedings, the Crossref records of the IEEE proceedings, and for
+#          1981-1997 the history of the conference by R. Reis in the VLSI-SoC 2017 book
+#          (https://doi.org/10.1007/978-3-030-15663-3_12).
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference
+# place    city and country (old name in brackets)
+# web      the dblp page of the proceedings, or the book (doi) when dblp does not list it
+# program  the file in data/programs/ with its papers ("" when no paper list is known yet)
+# checked  true when dates and place were read on the proceedings' record or in the history above
+
+- {n: 1, year: 1981, dates: "August 18-21, 1981", place: "Edinburgh, UK (as IFIP VLSI 81)", web: "", program: "", checked: true}
+- {n: 2, year: 1983, dates: "August 16-19, 1983", place: "Trondheim, Norway (as IFIP VLSI 83)", web: "", program: "", checked: true}
+- {n: 3, year: 1985, dates: "August 26-28, 1985", place: "Tokyo, Japan (as IFIP VLSI 85)", web: "", program: "", checked: true}
+- {n: 4, year: 1987, dates: "August 10-12, 1987", place: "Vancouver, Canada (as IFIP VLSI 87)", web: "", program: "", checked: true}
+- {n: 5, year: 1989, dates: "August 16-18, 1989", place: "Munich, Germany (as IFIP VLSI 89)", web: "", program: "", checked: true}
+- {n: 6, year: 1991, dates: "August 20-22, 1991", place: "Edinburgh, UK (as IFIP VLSI 91)", web: "https://dblp.org/db/conf/vlsi/vlsi1991.html", program: "vlsisoc1991.txt", checked: true}
+- {n: 7, year: 1993, dates: "September 7-10, 1993", place: "Grenoble, France (as IFIP VLSI 93)", web: "https://dblp.org/db/conf/vlsi/vlsi1993.html", program: "vlsisoc1993.txt", checked: true}
+- {n: 8, year: 1995, dates: "August 29 - September 1, 1995", place: "Chiba, Japan (as IFIP VLSI 95, together with ASP-DAC 95 and CHDL 95)", web: "", program: "", checked: true}
+- {n: 9, year: 1997, dates: "August 26-29, 1997", place: "Gramado, Brazil (as IFIP VLSI 97)", web: "https://doi.org/10.1007/978-0-387-35311-1", program: "vlsisoc1997.txt", checked: true}
+- {n: 10, year: 1999, dates: "December 1-4, 1999", place: "Lisbon, Portugal (as IFIP VLSI 99)", web: "https://dblp.org/db/conf/ifip10-5/ifip10-5-1999.html", program: "vlsisoc1999.txt", checked: true}
+- {n: 11, year: 2001, dates: "December 3-5, 2001", place: "Montpellier, France", web: "https://dblp.org/db/conf/ifip10-5/ifip10-5-2001.html", program: "vlsisoc2001.txt", checked: true}
+- {n: 12, year: 2003, dates: "December 1-3, 2003", place: "Darmstadt, Germany", web: "https://dblp.org/db/conf/vlsi/vlsisoc2003.html", program: "vlsisoc2003.txt", checked: true}
+- {n: 13, year: 2005, dates: "October 17-19, 2005", place: "Perth, Australia", web: "https://dblp.org/db/conf/vlsi/vlsisoc2005.html", program: "vlsisoc2005.txt", checked: true}
+- {n: 14, year: 2006, dates: "October 16-18, 2006", place: "Nice, France", web: "https://dblp.org/db/conf/vlsi/vlsisoc2006.html", program: "vlsisoc2006.txt", checked: true}
+- {n: 15, year: 2007, dates: "October 15-17, 2007", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/vlsi/vlsisoc2007.html", program: "vlsisoc2007.txt", checked: true}
+- {n: 16, year: 2008, dates: "October 13-15, 2008", place: "Rhodes, Greece", web: "https://dblp.org/db/conf/vlsi/vlsisoc2008.html", program: "vlsisoc2008.txt", checked: true}
+- {n: 17, year: 2009, dates: "October 12-14, 2009", place: "Florianópolis, Brazil", web: "https://doi.org/10.1109/VLSISOC.2009.6041321", program: "vlsisoc2009.txt", checked: true}
+- {n: 18, year: 2010, dates: "September 27-29, 2010", place: "Madrid, Spain", web: "https://dblp.org/db/conf/vlsi/vlsisoc2010.html", program: "vlsisoc2010.txt", checked: true}
+- {n: 19, year: 2011, dates: "October 3-5, 2011", place: "Hong Kong, China", web: "https://dblp.org/db/conf/vlsi/vlsisoc2011.html", program: "vlsisoc2011.txt", checked: true}
+- {n: 20, year: 2012, dates: "October 7-10, 2012", place: "Santa Cruz, California, USA", web: "https://dblp.org/db/conf/vlsi/vlsisoc2012.html", program: "vlsisoc2012.txt", checked: true}
+- {n: 21, year: 2013, dates: "October 7-9, 2013", place: "Istanbul, Turkey", web: "https://dblp.org/db/conf/vlsi/vlsisoc2013.html", program: "vlsisoc2013.txt", checked: true}
+- {n: 22, year: 2014, dates: "October 6-8, 2014", place: "Playa del Carmen, Mexico", web: "https://dblp.org/db/conf/vlsi/vlsisoc2014.html", program: "vlsisoc2014.txt", checked: true}
+- {n: 23, year: 2015, dates: "October 5-7, 2015", place: "Daejeon, South Korea", web: "https://dblp.org/db/conf/vlsi/vlsisoc2015.html", program: "vlsisoc2015.txt", checked: true}
+- {n: 24, year: 2016, dates: "September 26-28, 2016", place: "Tallinn, Estonia", web: "https://dblp.org/db/conf/vlsi/vlsisoc2016.html", program: "vlsisoc2016.txt", checked: true}
+- {n: 25, year: 2017, dates: "October 23-25, 2017", place: "Abu Dhabi, United Arab Emirates", web: "https://dblp.org/db/conf/vlsi/vlsisoc2017.html", program: "vlsisoc2017.txt", checked: true}
+- {n: 26, year: 2018, dates: "October 8-10, 2018", place: "Verona, Italy", web: "https://dblp.org/db/conf/vlsi/vlsisoc2018.html", program: "vlsisoc2018.txt", checked: true}
+- {n: 27, year: 2019, dates: "October 6-9, 2019", place: "Cusco, Peru", web: "https://dblp.org/db/conf/vlsi/vlsisoc2019.html", program: "vlsisoc2019.txt", checked: true}
+- {n: 28, year: 2020, dates: "October 5-7, 2020", place: "Salt Lake City, Utah, USA (virtual)", web: "https://dblp.org/db/conf/vlsi/vlsisoc2020.html", program: "vlsisoc2020.txt", checked: true}
+- {n: 29, year: 2021, dates: "October 4-7, 2021", place: "Singapore (virtual)", web: "https://dblp.org/db/conf/vlsi/vlsisoc2021.html", program: "vlsisoc2021.txt", checked: true}
+- {n: 30, year: 2022, dates: "October 3-5, 2022", place: "Patras, Greece", web: "https://dblp.org/db/conf/vlsi/vlsisoc2022.html", program: "vlsisoc2022.txt", checked: true}
+- {n: 31, year: 2023, dates: "October 16-18, 2023", place: "Dubai, United Arab Emirates", web: "https://dblp.org/db/conf/vlsi/vlsisoc2023.html", program: "vlsisoc2023.txt", checked: true}
+- {n: 32, year: 2024, dates: "October 6-9, 2024", place: "Tangier, Morocco", web: "https://dblp.org/db/conf/vlsi/vlsisoc2024.html", program: "vlsisoc2024.txt", checked: true}
+- {n: 33, year: 2025, dates: "October 12-15, 2025", place: "Puerto Varas, Chile", web: "https://dblp.org/db/conf/vlsi/vlsisoc2025.html", program: "vlsisoc2025.txt", checked: true}
+- {n: 34, year: 2026, dates: "October 11-14, 2026", place: "Limassol, Cyprus", web: "https://dblp.org/db/conf/vlsi/vlsisoc2026.html", program: "vlsisoc2026.txt", checked: true}
