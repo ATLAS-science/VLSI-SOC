@@ -1,4 +1,4 @@
-# VLSI-SoC Authors Atlas
+# VLSI-SoC (IFIP VLSI) Authors Atlas
 
 **Open the atlas: https://zebozebo702.github.io/VLSI-SOC/**
 
@@ -38,6 +38,11 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   session of young researchers. They are counted as **posters**, apart from the full papers.
 - **Talks**: the keynotes, invited talks, tutorials and panels printed in the proceedings are shown with a
   label and counted apart from the papers.
+- **Programmes**: for 2007, 2009, 2011, 2013-2015 and 2017-2026 (not 2025) the conference programme gives the
+  sessions, the session chairs, the keynotes, tutorials, special-session talks and panels. A paper of the
+  proceedings is put in its session; a paper presented in a poster session or the PhD (or Student) Forum
+  is counted as a **poster**. Talks of the programme that are not in the proceedings are added as talks.
+  For 2012 and 2016 only the keynotes (and the 2012 tutorial and panel) are known.
 
 ## Where the data come from
 
@@ -59,6 +64,11 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   lists, so the VLSI 95 part is pages 697-856: 25 papers, added from Crossref. dblp does not list them.
   Most authors are printed with initials only; an author is joined to a dblp person when a dblp record of the
   same years has the same author together with a co-author of this paper. 9 are shown by name.
+- **Programmes**: the conference web sites and their copies on the Internet Archive
+  (https://web.archive.org/), the EasyChair programmes of 2017 and 2023, and the site of 2026
+  (https://vlsi-soc.com/2026/program.html). The source of each year is written at the top of its file in
+  [`data/programs/`](data/programs/); the programme itself is kept in [`data/programme/`](data/programme/)
+  and put in by `tools/add_programme.py`.
 - **Dates and places**: the dblp and Crossref records of the proceedings; for 1981-1997 the history of the
   conference by Ricardo Reis in the VLSI-SoC 2017 book (https://doi.org/10.1007/978-3-030-15663-3_12).
   They are in [`data/workshops.yaml`](data/workshops.yaml).
@@ -75,7 +85,8 @@ so that every user of dblp gets the fix.
 
 - VLSI 81, 83, 85, 87 and 89: their books (Academic Press, North-Holland) are in no bibliographic database.
 - The proceedings of 2005 and 2008 (only the later Springer books are listed). No Springer book of 2022 was found.
-- The sessions and session chairs, and the keynotes, tutorials and panels that are not printed in the proceedings.
+- The programmes (sessions, session chairs, keynotes) of 1981-2006, 2008, 2010 and 2025, the sessions of 2012
+  and 2016, and the titles of a few keynotes (2007, 2023).
 - Affiliations.
 
 ## One of several conference atlases

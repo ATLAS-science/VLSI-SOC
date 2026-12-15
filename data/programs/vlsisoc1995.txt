@@ -1,4 +1,4 @@
-# VLSI-SoC 1995
+# VLSI-SoC (IFIP VLSI) 1995
 # source: Crossref (https://api.crossref.org/), read 2026-12-15: 25 papers that dblp does not list
 #   Most names are printed with initials only. A person is joined to a dblp person when a dblp record of
 #   1989-2002 has that name together with a co-author of the paper; the others are written by name only.

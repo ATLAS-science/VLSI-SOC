@@ -1,0 +1,682 @@
+{
+ "year": 2021,
+ "source": "https://vlsisoc.github.io/program, final programme https://vlsisoc.github.io/assets/pdf/FinalProgram.pdf (copy on https://web.archive.org/)",
+ "read": "2026-12-15",
+ "note": "The programme names no session chairs; special sessions list their organizers as chairs.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Deep Learning Software Stack: What Every NN Accelerator Architect Should Know",
+     "authors": [
+      "Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Preventing Secret leaks from Edge Devices",
+     "authors": [
+      "Ruby Lee {Ruby Lee Dblpbbjxhhcg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Memory-Centric Artificial Intelligence",
+     "authors": [
+      "Damien Querlioz {Damien Querlioz Dblpidxbbcbd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industrial talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Intelligent Edge security challenges and HW based technologies to the rescue",
+     "authors": [
+      "Sunil Cheruvu"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Optimizing memory device technology for energy efficient AI hardware",
+     "authors": [
+      "Peter Debacker {Peter Debacker Dblpbbixifgi}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Running Privacy-aware Machine Learning Applications on Edge Devices",
+     "authors": [
+      "Kanishka Bhaduri {Kanishka Bhaduri Dblpbbxdbge}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special session: Towards Reliable In-Memory Computing: From Emerging Devices to Post-von-Neumann Architectures",
+   "chairs": [
+    "Hussam Amrouch {Hussam Amrouch Dblpjexbaggd}",
+    "Ilia Polian {Ilia Polian Dblpjexeffc}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Reliable Computing Beyond von-Neumann on Unreliable Ferroelectric Transistors",
+     "authors": [
+      "Hussam Amrouch {Hussam Amrouch Dblpjexbaggd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Emerging Memristive Devices for Unconventional Brain-Inspired Computing",
+     "authors": [
+      "Nan Du {Nan Du Dblpigxefdjye}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Ultra-low Power Memristor based Computation-in-Memory for Edge AI",
+     "authors": [
+      "Said Hamdioui {Said Hamdioui Dblphfxejea}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special session: Secure Hardware Architectures",
+   "chairs": [
+    "Nele Mentens {Nele Mentens Dblpcdxdiha}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "In Hardware We Trust? From TPMs to Enclave Computing on RISC-V",
+     "authors": [
+      "Ahmad-Reza Sadeghi {Ahmad-Reza Sadeghi Dblpsxahmadrezasadeghi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Physical security evaluation of rotation-based countermeasures",
+     "authors": [
+      "Konstantina Miteloudi {Konstantina Miteloudi Dblpdagxhbcd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Secure Post-Quantum Crypto in MPSoC Environments",
+     "authors": [
+      "Johanna Sepulveda {Johanna Sepúlveda Dblpijxiiid}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special session: Intelligent, Secure, Efficient Cyber-Physical Systems on Heterogeneous System on Chips",
+   "chairs": [
+    "Apostolos P. Fournaris {Apostolos P. Fournaris Dblpidxegcc}",
+    "Aris Lalos {Aris S. Lalos Dblpcixbbed}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Accelerating 3D scene analysis for autonomous driving on embedded AI computing platforms",
+     "authors": [
+      "Nousias Stavros"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "High-Level Synthesis design approach for Number-Theoretic Transform Implementations",
+     "authors": [
+      "Alexander El-Kandy"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Challenges Towards Hardware Acceleration of the Deformable Shape Tracking Application",
+     "authors": [
+      "Georgios Keramidas {Georgios Keramidas Dblpgfxbbad}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Emerging Technologies and Analog/Mixed-signal Circuits",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 13.56 MHz Active Rectifier with PMOS AC-DC Interface for Wireless Powered Medical Implants",
+     "authors": [
+      "Jianming Zhao {Jianming Zhao Dblpebxgbig}",
+      "Yuan Gao {Yuan Gao Dblphgxcefcybb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Design of Fully Differential Energy-Efficient Inverter-Based Low-Noise Amplifier for Ultrasound Imaging",
+     "authors": [
+      "Zhaoyang Cao {Zhaoyang Cao Dblpchdxcabe}",
+      "Tan-Tan Zhang {Tan-Tan Zhang Dblpcgfxcejh}",
+      "Yuan Gao {Yuan Gao Dblphgxcefcybb}",
+      "Wang Ling Goh {Wang Ling Goh Dblpccxeabi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Reconfigurable Nanophotonic Architecture based on Phase Change Material",
+     "authors": [
+      "Parya Zolfaghari {Parya Zolfaghari Dblpdagxhbdc}",
+      "Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Metastability with Emerging Reconfigurable Transistors: Exploiting Ambipolarity for Throughput",
+     "authors": [
+      "Abhiroop Bhattacharjee {Abhiroop Bhattacharjee Dblpchdxedca}",
+      "Shubham Rai {Shubham Rai Dblpcbixbbbj}",
+      "Ansh Rupani {Ansh Rupani Dblpcbixbbib}",
+      "Michael Raitza {Michael Raitza Dblpbcbxbgfc}",
+      "Akash Kumar {Akash Kumar Dblpcjxebe}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-referenced and regulated sensing solution for PCM with OTS selector",
+     "authors": [
+      "Julien Gasquez {J. Gasquez Dblpdagxgjgh}",
+      "Bastien Giraud {Bastien Giraud Dblpifxfebd}",
+      "Philippe Boivin {P. Boivin Dblpbfhxjhef}",
+      "Yohann Moustapha-Rabault {Y. Moustapha-Rabault Dblpcgfxihcg}",
+      "Vincenzo Della-Marca {Vincenzo Della Marca Dblpbcfxdbjj}",
+      "Jean- Pierre Walder {Jean-Pierre Walder Dblpdacxbddj}",
+      "Jean-Michel Portal {Jean-Michel Portal Dblpaixeija}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "VLSI and Embedded System Design",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Processor Architecture Optimization for Spatially Dynamic Neural Networks",
+     "authors": [
+      "Steven Colleman {Steven Colleman Dblpcigxihii}",
+      "Thomas Verelst {Thomas Verelst Dblpcdhxjhbf}",
+      "Linyan Mei {Linyan Mei Dblpcefxicaf}",
+      "Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}",
+      "Marian Verhelst {Marian Verhelst Dblpjcxdcdd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-In-The Loop Emulation for Agile Co-Design of Parallel Ultra-Low Power IoT Processors",
+     "authors": [
+      "Luca Valente {Luca Valente Dblpbbjxcfic}",
+      "Davide Rossi {Davide Rossi Dblpedxcibfyb}",
+      "Luca Benini {Luca Benini Dblpbxlucabenini}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "AdapTTA: Adaptive Test-Time Augmentation for Reliable Embedded ConvNets",
+     "authors": [
+      "Luca Mocerino {Luca Mocerino Dblpcebxbaif}",
+      "Roberto Giorgio Rizzo {Roberto Giorgio Rizzo Dblpbgcxjjjc}",
+      "Valentino Peluso {Valentino Peluso Dblpbjbxgich}",
+      "Andrea Calimera {Andrea Calimera Dblpdgxcjb}",
+      "Enrico Macii {Enrico Macii Dblpjhxggei}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Random Forests for Energy-Efficient Inference on Microcontrollers",
+     "authors": [
+      "Francesco Daghero {Francesco Daghero Dblpcicxfaci}",
+      "Alessio Burrello {Alessio Burrello Dblpcchxdeci}",
+      "Chen Xie {Chen Xie Dblpdgxccicyc}",
+      "Luca Benini {Luca Benini Dblpbxlucabenini}",
+      "Andrea Calimera {Andrea Calimera Dblpdgxcjb}",
+      "Enrico Macii {Enrico Macii Dblpjhxggei}",
+      "Massimo Poncino {Massimo Poncino Dblpcaxgjb}",
+      "Daniele Jahier Pagliari {Daniele Jahier Pagliari Dblpbhdxhbdd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A 25 TOPS/W High Power Efficiency Deterministic and Split Stochastic MAC (SC-MAC) Design",
+     "authors": [
+      "Ming Ming Wong {Ming Ming Wong Dblpabxiafj}",
+      "Lu Chen {Lu Chen Dblpgjxbfh}",
+      "Anh Tuan Do {Anh Tuan Do Dblpddxjaha}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Testing and Verification",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "System-level bug explanation through program slicing and instruction clusterization",
+     "authors": [
+      "Moreno Bragaglio {Moreno Bragaglio Dblpcifxeach}",
+      "Samuele Germiniani {Samuele Germiniani Dblpcifxeaci}",
+      "Graziano Pravadelli {Graziano Pravadelli Dblpiexcaeh}",
+      "Nicola Donatelli {Nicola Donatelli Dblpdagxhafe}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Metamorphic Testing for Processor Verification: A RISC-V Case Study at the Instruction Level",
+     "authors": [
+      "Frank Riese {Frank Riese Dblpdagxhceg}",
+      "Vladimir Herdt {Vladimir Herdt Dblpbdaxbdhf}",
+      "Daniel Große {Daniel Große Dblpgixhfi}",
+      "Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On Antagonism Between Side-Channel Security and Soft-Error Reliability in BNN Inference Engines",
+     "authors": [
+      "Xinhui Lai {Xinhui Lai Dblpcdcxacia}",
+      "Thomas Lange {Thomas Lange Dblphixcdea}",
+      "Aneesh Balakrishnan {Aneesh Balakrishnan Dblpcehxabjh}",
+      "Dan Alexandrescu {Dan Alexandrescu Dblpdgxegga}",
+      "Maksim Jenihhin {Maksim Jenihhin Dblpdixggii}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-layer Approach to Assess FMEA on Critical Systems and Evaluate High-Level Model Realism",
+     "authors": [
+      "Julie Roux {Julie Roux Dblpcgfxjdic}",
+      "Katell Morin-Allory {Katell Morin-Allory Dblpgcxdgfj}",
+      "Vincent Beroulle {Vincent Beroulle Dblpfbxfhhc}",
+      "Régis Leveugle {Régis Leveugle Dblpafxcgjg}",
+      "Gilles Genevrier {Gilles Genévrier Dblpbihxjcbg}",
+      "Frédéric Cézilly {Frédéric Cézilly Dblpbihxjchi}",
+      "Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}",
+      "François Cerisier {François Cerisier Dblpcgfxjfdb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On the Evaluation of SEEs on Open-Source Embedded Static RAMs",
+     "authors": [
+      "Luca Sterpone {Luca Sterpone Dblpggxdfai}",
+      "Sarah Azimi {Sarah Azimi Dblpbgjxjcfb}",
+      "Corrado De Sio {Corrado De Sio Dblpcdfxadch}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Computer-Aided Design and Design for Security",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Security Assessment of Heterogeneous SoC-FPGA: On the Practicality of Cache Timing Attacks",
+     "authors": [
+      "Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}",
+      "El Mehdi Benhani {El Mehdi Benhani Dblpcbbxciib}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Logic Locking at the Frontiers of Machine Learning: A Survey on Developments and Opportunities",
+     "authors": [
+      "Dominik Sisejkovic {Dominik Sisejkovic Dblpbfcxfcgj}",
+      "Lennart M. Reimann {Lennart M. Reimann Dblpcggxceja}",
+      "Elmira Moussavi {Elmira Moussavi Dblpcjgxdifd}",
+      "Farhad Merchant {Farhad Merchant Dblpbebxagej}",
+      "Rainer Leupers {Rainer Leupers Dblpbexgdag}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Aspect-Oriented Design Automation with Model Transformation",
+     "authors": [
+      "Zhao Han {Zhao Han Dblpbbxifjc}",
+      "Deyan Wang {Deyan Wang Dblpcefxjfjd}",
+      "Gabriel Rutsch {Gabriel Rutsch Dblpdagxhcid}",
+      "Bowen Li {Bowen Li Dblphfxbaeha}",
+      "Sebastian Siegfried Prebeck {Sebastian Siegfried Prebeck Dblpdagxhadf}",
+      "Daniela Sanchez Lopera {Daniela Sanchez Lopera Dblpchjxffca}",
+      "Keerthikumara Devarajegowda {Keerthikumara Devarajegowda Dblpcbaxfici}",
+      "Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A High-Level Design Flow for Locally Body-Biased Asynchronous Circuits",
+     "authors": [
+      "Yoan Decoudu {Yoan Decoudu Dblpcejxghdc}",
+      "Katell Morin-Allory {Katell Morin-Allory Dblpgcxdgfj}",
+      "Laurent Fesquet {Laurent Fesquet Dblpghxdced}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Efficient Implementation of Activation Functions for LSTM accelerators",
+     "authors": [
+      "Yi Sheng Chong {Yi Sheng Chong Dblpchjxbehd}",
+      "Wang Ling Goh {Wang Ling Goh Dblpccxeabi}",
+      "Yew Soon Ong {Yew Soon Ong Dblpgexebdg}",
+      "Vishnu P. Nambiar {Vishnu P. Nambiar Dblpfdxiggf}",
+      "Anh Tuan Do {Anh Tuan Do Dblpddxjaha}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "An Efficient Light-weight Configurable Approximate Adder Design",
+     "authors": [
+      "Hongwei Li {Hongwei Li Dblpdjxffee}",
+      "Xuemei Fan {Xuemei Fan Dblpcfixdcae}",
+      "Qiang Li {Qiang Li Dblphcxihc}",
+      "Hao Liu {Hao Liu Dblpajxdcbeybd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Algebraic Techniques for Rectification of Finite Field Circuits",
+     "authors": [
+      "Vikas Rao {Vikas Rao Dblpcddxahhd}",
+      "Haden Ondricek {Haden Ondricek Dblpcjcxffaa}",
+      "Priyank Kalla {Priyank Kalla Dblpcaxehfj}",
+      "Florian Enescu {Florian Enescu Dblpgaxceig}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Evaluating a DFT Strategy’s Capability to Detect Emerging Faults in RRAMs",
+     "authors": [
+      "Thiago Santos Copetti {Thiago Santos Copetti Dblpbbfxiade}",
+      "Leticia Maria Bolzani Poehls {Letícia Maria Bolzani Poehls Dblpjixddeh}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Using Monte Carlo Tree Search for CAD – A Case-study with Designing Cross-layer Reliability for Heterogeneous Embedded Systems",
+     "authors": [
+      "Siva Satyendra Sahoo {Siva Satyendra Sahoo Dblpbhjxcjfc}",
+      "Akash Kumar {Akash Kumar Dblpcjxebe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "A 12 pA Sigma Delta ADC Topology for Chemiresistive Sensor-Based Application",
+     "authors": [
+      "Matthieu Couriol {Matthieu Couriol Dblpdagxgjcd}",
+      "Edouard Giacomin {Edouard Giacomin Dblpbjgxdhbe}",
+      "Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Novel High-Gain Amplifier Circuit Using Super-Steep-Subthreshold-Slope Field-Effect Transistors",
+     "authors": [
+      "Matthieu Couriol {Matthieu Couriol Dblpdagxgjcd}",
+      "Patsy Cadareanu {Patsy Cadareanu Dblpccjxedcf}",
+      "Edouard Giacomin {Edouard Giacomin Dblpbjgxdhbe}",
+      "Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Energy Efficient and Multiplierless Approximate Integer DCT Implementation for HEVC",
+     "authors": [
+      "Skandha Deepsita Sarvepalli",
+      "Divya K",
+      "Noor Mahammad Sk {Noor Mahammad Sk Dblpdidxgfje}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Reducing Breakdown Voltage in a Bipolar Impact Ionization MOSFET (BI-MOS) using Gate– Source Underlap",
+     "authors": [
+      "Akshay Balaji {Akshay Balaji Dblpdagxhahe}",
+      "Sneh Saurabh {Sneh Saurabh Dblpcbhxajdd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "CLEO-CoDe: Exploiting Constrained Decoding for Cross-Layer Energy Optimization in Heterogeneous Embedded Systems",
+     "authors": [
+      "Siva Satyendra Sahoo {Siva Satyendra Sahoo Dblpbhjxcjfc}",
+      "Akash Kumar {Akash Kumar Dblpcjxebe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PhD Forum",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Trustworthy Hardware Design with Logic Locking",
+     "authors": [
+      "Dominik Sisejkovic {Dominik Sisejkovic Dblpbfcxfcgj}",
+      "Rainer Leupers {Rainer Leupers Dblpbexgdag}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Ph.D. Forum: Hardware Trojans in Reconfigurable Computing",
+     "authors": [
+      "Qazi Arbab Ahmed {Qazi Arbab Ahmed Dblpcdixbiad}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Exploring a New Tool for Automatic Layout Synthesis for FDSOI 28 nm",
+     "authors": [
+      "Vitor Hugo Fuerstenau Maciel {Vitor Hugo F. Maciel Dblpdagxgjgg}",
+      "Germano Girondi {Germano Girondi Dblpdagxhafb}",
+      "Elias de Almeida Ramos {Elias de Almeida Ramos Dblpbcaxaejc}",
+      "Ricardo Augusto da Luz Reis {Ricardo Reis Dblprxradaluzreis}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Classical and Physical Security of Symmetric Key Cryptographic Algorithms",
+     "authors": [
+      "Anubhab Baksi {Anubhab Baksi Dblpbgaxdief}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Practical Side-Channel and Fault Attacks on Lattice-Based Cryptography",
+     "authors": [
+      "Prasanna Ravi {Prasanna Ravi Dblpbfdxcehf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "In Quest for Fast and Secure SoC",
+     "authors": [
+      "Naina Gupta {Naina Gupta Dblpidxhjfdyb}",
+      "Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Formal Analysis of Physically Unclonable Functions",
+     "authors": [
+      "Durba Chatterjee {Durba Chatterjee Dblpccfxgjfh}",
+      "Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}",
+      "Aritra Hazra {Aritra Hazra Dblpijxfcdh}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Design and Analysis of Logic Locking Techniques",
+     "authors": [
+      "Akashdeep Saha {Akashdeep Saha Dblpcejxafhi}",
+      "Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}",
+      "Rajat Subhra Chakraborty {Rajat Subhra Chakraborty Dblpafxbfhj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxiafj": "01/8059",
+  "Dblpafxbfhj": "05/1579",
+  "Dblpafxcgjg": "05/2696",
+  "Dblpaixeija": "08/4890",
+  "Dblpajxdcbeybd": "09/3214-13",
+  "Dblpbbfxiade": "115/8034",
+  "Dblpbbixifgi": "118/8568",
+  "Dblpbbjxcfic": "119/2582",
+  "Dblpbbjxhhcg": "119/7726",
+  "Dblpbbxdbge": "11/3164",
+  "Dblpbbxifjc": "11/8592",
+  "Dblpbcaxaejc": "120/0492",
+  "Dblpbcbxbgfc": "121/1652",
+  "Dblpbcfxdbjj": "125/3199",
+  "Dblpbcxghhj": "12/6779",
+  "Dblpbdaxbdhf": "130/1375",
+  "Dblpbebxagej": "141/0649",
+  "Dblpbexgdag": "14/6306",
+  "Dblpbfcxfcgj": "152/5269",
+  "Dblpbfdxcehf": "153/2475",
+  "Dblpbfhxjhef": "157/9745",
+  "Dblpbgaxdief": "160/3845",
+  "Dblpbgcxjjjc": "162/9992",
+  "Dblpbgjxjcfb": "169/9251",
+  "Dblpbhdxhbdd": "173/7133",
+  "Dblpbhjxcjfc": "179/2952",
+  "Dblpbihxjcbg": "187/9216",
+  "Dblpbihxjchi": "187/9278",
+  "Dblpbjbxgich": "191/6827",
+  "Dblpbjgxdhbe": "196/3714",
+  "Dblpbxlucabenini": "b/LucaBenini",
+  "Dblpcaxehfj": "20/4759",
+  "Dblpcaxgjb": "20/691",
+  "Dblpcbaxfici": "210/5828",
+  "Dblpcbbxciib": "211/2881",
+  "Dblpcbhxajdd": "217/0933",
+  "Dblpcbixbbbj": "218/1119",
+  "Dblpcbixbbib": "218/1181",
+  "Dblpccfxgjfh": "225/6957",
+  "Dblpcchxdeci": "227/3428",
+  "Dblpccjxedcf": "229/4325",
+  "Dblpccxeabi": "22/4018",
+  "Dblpcdcxacia": "232/0280",
+  "Dblpcddxahhd": "233/0773",
+  "Dblpcdfxadch": "235/0327",
+  "Dblpcdhxjhbf": "237/9715",
+  "Dblpcdixbiad": "238/1803",
+  "Dblpcdxdiha": "23/3870",
+  "Dblpcebxbaif": "241/1085",
+  "Dblpcefxicaf": "245/8205",
+  "Dblpcefxjfjd": "245/9593",
+  "Dblpcehxabjh": "247/0197",
+  "Dblpcejxafhi": "249/0578",
+  "Dblpcejxghdc": "249/6732",
+  "Dblpcfixdcae": "258/3204",
+  "Dblpcgfxcejh": "265/2497",
+  "Dblpcgfxihcg": "265/8726",
+  "Dblpcgfxjdic": "265/9382",
+  "Dblpcgfxjfdb": "265/9531",
+  "Dblpcggxceja": "266/2490",
+  "Dblpchdxcabe": "273/2014",
+  "Dblpchdxedca": "273/4320",
+  "Dblpchjxbehd": "279/1473",
+  "Dblpchjxffca": "279/5520",
+  "Dblpcicxfaci": "282/5028",
+  "Dblpcifxeach": "285/4027",
+  "Dblpcifxeaci": "285/4028",
+  "Dblpcigxihii": "286/8788",
+  "Dblpcixbbed": "28/1143",
+  "Dblpcjcxffaa": "292/5500",
+  "Dblpcjgxdifd": "296/3853",
+  "Dblpcjxebe": "29/414",
+  "Dblpdacxbddj": "302/1339",
+  "Dblpdagxgjcd": "306/6923",
+  "Dblpdagxgjgg": "306/6966",
+  "Dblpdagxgjgh": "306/6967",
+  "Dblpdagxhadf": "306/7035",
+  "Dblpdagxhafb": "306/7051",
+  "Dblpdagxhafe": "306/7054",
+  "Dblpdagxhahe": "306/7074",
+  "Dblpdagxhbcd": "306/7123",
+  "Dblpdagxhbdc": "306/7132",
+  "Dblpdagxhceg": "306/7246",
+  "Dblpdagxhcid": "306/7283",
+  "Dblpddxjaha": "33/9070",
+  "Dblpdgxccicyc": "36/2282-2",
+  "Dblpdgxcjb": "36/291",
+  "Dblpdgxegga": "36/4660",
+  "Dblpdidxgfje": "383/6594",
+  "Dblpdixggii": "38/6688",
+  "Dblpdjxffee": "39/5544",
+  "Dblpdxrolfdrechsler": "d/RolfDrechsler",
+  "Dblpebxgbig": "41/6186",
+  "Dblpedxcibfyb": "43/2815-1",
+  "Dblpeexbcdi": "44/1238",
+  "Dblpeixjfbd": "48/9513",
+  "Dblpexwolfgangecker": "e/WolfgangEcker",
+  "Dblpfbxfhhc": "51/5772",
+  "Dblpfdxiggf": "53/8665",
+  "Dblpgaxceig": "60/2486",
+  "Dblpgcxdgfj": "62/3659",
+  "Dblpgexebdg": "64/4136",
+  "Dblpgfxbbad": "65/1103",
+  "Dblpggxdfai": "66/3508",
+  "Dblpghxdced": "67/3243",
+  "Dblpgixhfi": "68/758",
+  "Dblpgjxbfh": "69/157",
+  "Dblphcxihc": "72/872",
+  "Dblphfxbaeha": "75/10470",
+  "Dblphfxejea": "75/4940",
+  "Dblphgxcefcybb": "76/2452-11",
+  "Dblphixcdea": "78/2340",
+  "Dblphjxcdic": "79/2382",
+  "Dblpidxbbcbd": "83/11213",
+  "Dblpidxegcc": "83/4622",
+  "Dblpidxhjfdyb": "83/7953-1",
+  "Dblpiexcaeh": "84/2047",
+  "Dblpifxdahj": "85/3079",
+  "Dblpifxfebd": "85/5413",
+  "Dblpigxefdjye": "86/4539-4",
+  "Dblpijxfcdh": "89/5237",
+  "Dblpijxiiid": "89/8883",
+  "Dblpjcxdcdd": "92/3233",
+  "Dblpjexbaggd": "94/10663",
+  "Dblpjexeffc": "94/4552",
+  "Dblpjhxggei": "97/6648",
+  "Dblpjixddeh": "98/3347",
+  "Dblpjjxefdf": "99/4535",
+  "Dblpkxkurtkeutzer": "k/KurtKeutzer",
+  "Dblprxradaluzreis": "r/RAdaLuzReis",
+  "Dblpsxahmadrezasadeghi": "s/AhmadRezaSadeghi"
+ }
+}

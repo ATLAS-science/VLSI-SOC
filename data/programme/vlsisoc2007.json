@@ -1,0 +1,885 @@
+{
+ "year": 2007,
+ "source": "http://www.vlsisoc2007.gatech.edu/agenda.php (copy on https://web.archive.org/)",
+ "read": "2026-12-15",
+ "note": "Sessions, chairs, posters and the panel from the conference agenda. The agenda names the keynote speakers (Serge Leef, James Meindl, Gene A. Frantz) but not their talk titles.",
+ "sessions": [
+  {
+   "title": "Panel",
+   "chairs": [
+    "Byunghoo Jung {Byunghoo Jung Dblpfjxgge}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "System-In-Package vs. System-on-Chip",
+     "authors": [
+      "Byunghoo Jung {Byunghoo Jung Dblpfjxgge}",
+      "Rao R Tummala {Rao R Tummala Dblpbfxgigd}",
+      "Madhavan Swaminathan {Madhavan Swaminathan Dblpiexcihb}",
+      "Salvador Mir {Salvador Mir Dblphixgbgi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Analog Circuit Design",
+   "chairs": [
+    "Kenneth W. Hsu {Kenneth W. Hsu Dblpfdxegg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power Invariant Secure IC Design Methodology Using Reduced Complementary Dynamic and Differential Logic",
+     "authors": [
+      "Vijay Sundaresan {Vijay Sundaresan Dblpfbxcjfj}",
+      "Srividhya Rammohan {Srividhya Rammohan Dblpejxcijg}",
+      "Ranga Vemuri {Ranga Vemuri Dblpibxcjea}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Neuromorphic Building Blocks for Adaptable Cortical Feature Maps",
+     "authors": [
+      "C.M. Markan {C. M. Markan Dblpcexggdi}",
+      "Priti Gupta {Priti Gupta Dblpbfxgeie}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Analog Programmable Multi-Dimensional Radial Basis Function Based Classifier",
+     "authors": [
+      "Sheng-Yu Peng {Sheng-Yu Peng Dblpcbxgeab}",
+      "Paul Hasler {Paul E. Hasler Dblpdexbhdc}",
+      "David Anderson {David V. Anderson Dblphjxghhe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "CAD Tools",
+   "chairs": [
+    "Wayne Wolf {Wayne H. Wolf Dblpdhgxgfgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ReCPU: a Parallel and Pipelined Architecture for Regular Expression Matching",
+     "authors": [
+      "Marco Paolieri {Marco Paolieri Dblpahxbgf}",
+      "Ivano Bonesana {Ivano Bonesana Dblpbgxbcgb}",
+      "Marco Domenico Santambrogio {Marco D. Santambrogio Dblpjexfeig}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Use of Gray Decoding for Implementation of Symmetric Functions",
+     "authors": [
+      "Osnat Keren {Osnat Keren Dblphexghfe}",
+      "Ilya Levin {Ilya Levin Dblpjixfbe}",
+      "Radomir Stankovic {Radomir S. Stankovic Dblpfdxecjd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Parametric Structure-Preserving Model Order Reduction",
+     "authors": [
+      "Jorge Fernandez Villena {Jorge Fernandez Villena Dblpdfxgcei}",
+      "Wil Schilders {Wil H. A. Schilders Dblpihxdhij}",
+      "L. Miguel Silveira {L. Miguel Silveira Dblpsxluismiguelsilveira}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Modeling and Simulation",
+   "chairs": [
+    "David Atienza Alonso {David Atienza Dblpaxdavidatienza}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hierarchical Statistical Analysis of Performance Variation for Continuous-Time Delta-Sigma Modulators",
+     "authors": [
+      "Hua Tang {Hua Tang Dblpbbxfbhb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "First Order Quasi-Static SOI MOSFET Channel Capacitance Model",
+     "authors": [
+      "Sameer Sharma {Sameer Sharma Dblpchxdhjd}",
+      "Louis Johnson {L. G. Johnson Dblphjxbfeb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Regression based Circuit Matrix Models for Accurate Performance Estimation of Analog Circuits",
+     "authors": [
+      "Almitra Pradhan {Almitra Pradhan Dblpjgxfcjc}",
+      "Ranga Vemuri {Ranga Vemuri Dblpibxcjea}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reconfigurable System",
+   "chairs": [
+    "Flavio Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Software-Supported Methodology for Designing High-Performance 3D FPGA Architectures",
+     "authors": [
+      "Kostas Siozios {Kostas Siozios Dblpsxksiozios}",
+      "Kostas Sotiriadis {Kostas Sotiriadis Dblpidxibh}",
+      "Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}",
+      "Vassilis F. Pavlidis"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating Design Time for System Circuits",
+     "authors": [
+      "Cyrus Bazeghi {Cyrus Bazeghi Dblpjcxbdfd}",
+      "Javi Martinez",
+      "Brian Greskamp {Brian Greskamp Dblpaexcegi}",
+      "Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}",
+      "Jose Renau {Jose Renau Dblpibxgajh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent Acceleration of Data Dependent Instructions for General Purpose Processors",
+     "authors": [
+      "Antonio Carlos Schneider Beck {Antonio Carlos Schneider Beck Dblpacxhacb}",
+      "Luigi Carro {Luigi Carro Dblpcfxfcbe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Communication",
+   "chairs": [
+    "Subhasish Mitra {Subhasish Mitra Dblpdaxefgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VLSI Models of Network-on-Chip Interconnect",
+     "authors": [
+      "Dimitrios Serpanos {Dimitrios N. Serpanos Dblpehxddb}",
+      "Wayne Wolf {Wayne H. Wolf Dblpdhgxgfgg}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Analysis of Systematic and Random Variability of Flip-Flop Race Immunity in 130nm and 90 nm CMOS Technologies",
+     "authors": [
+      "Gustavo Neuberger {Gustavo Neuberger Dblpiixefch}",
+      "Fernanda Kastensmidt {Fernanda Lima Kastensmidt Dblplxfgdlimakastensmidt}",
+      "Ricardo Reis {Ricardo Reis Dblprxradaluzreis}",
+      "Gilson Wirth {Gilson I. Wirth Dblpehxfaja}",
+      "Ralf Brederlow {Ralf Brederlow Dblpcgxgcag}",
+      "Christian Pacha {Christian Pacha Dblpfhxifj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "AC_Coupling Strategy for High-Speed Transceivers of 10 Gbps and Beyond",
+     "authors": [
+      "Yikui Dong {Yikui Dong Dblpeaxbgic}",
+      "Steve Howard {Steve Howard Dblpebxffja}",
+      "Freeman Zhong {Freeman Zhong Dblpghxceg}",
+      "Scott Lowrie {Scott Lowrie Dblpgexegce}",
+      "Ken Paradis {Ken Paradis Dblpdixfcai}",
+      "Jan Kolnik {Jan Kolnik Dblpjexgjef}",
+      "Jeff Burleson {Jeff Burleson Dblpbexedhb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "High-Level Synthesis",
+   "chairs": [
+    "Amara Amara {Amara Amara Dblpedxdhgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Obtaining Delay Distribution of Dynamic Logic Circuits by Error Propagation at the Electrical Level",
+     "authors": [
+      "Lucas Brusamarello {Lucas Brusamarello Dblpbjxdaea}",
+      "Roberto da Silva {Roberto da Silva Dblpjbxcbad}",
+      "Gilson Wirth {Gilson I. Wirth Dblpehxfaja}",
+      "Ricardo Reis {Ricardo Reis Dblprxradaluzreis}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing Wire Delays by Net-Topology Aware Binding During Floorplan-Driven High Level Synthesis",
+     "authors": [
+      "Vyas Krishnan {Vyas Krishnan Dblpcexggdd}",
+      "Srinivas Katkoori {Srinivas Katkoori Dblpabxeabc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "SWORD: A SAT Like Prover Using Word Level Information",
+     "authors": [
+      "Robert Wille {Robert Wille Dblpjixbhee}",
+      "Görschwin Fey {Görschwin Fey Dblpcaxehhg}",
+      "Daniel Große {Daniel Große Dblpgixhfi}",
+      "Stephan Eggersglüß {Stephan Eggersglüß Dblpfaxgfaj}",
+      "Rolf Drechsler (Univ. of Bremen",
+      "Germany Top"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New Devices",
+   "chairs": [
+    "Sung Kyu Lim {Sung Kyu Lim Dblpfixccdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A High-Driving Class-AB Buffer Amplifier with a New Pseudo Source Follower",
+     "authors": [
+      "Chih-Wen Lu {Chih-Wen Lu Dblpcgxcij}",
+      "Yen-Chih Shen {Yen-Chih Shen Dblpiixgacf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A New Analytical Approach of the Impact of Jitter on Continuous Time Delta Sigma Converters",
+     "authors": [
+      "Julien Goulier {Julien Goulier Dblpfhxgbic}",
+      "Eric Andre {Eric André Dblpiaxbbi}",
+      "Marc Renaudin {Marc Renaudin Dblpfjxeajc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Transistor Level Automatic Layout Generator for Non-Complementary CMOS Cells",
+     "authors": [
+      "Adriel Ziesemer {Adriel Ziesemer Dblpgaxefec}",
+      "Cristiano Lazzari {Cristiano Lazzari Dblpjgxehbb}",
+      "Ricardo Reis {Ricardo Reis Dblprxradaluzreis}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special session: Reconfigurable and Hybrid System",
+   "chairs": [
+    "Hsien-Hsin Sean Lee {Hsien-Hsin Sean Lee Dblpbgixfjjc}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Computing and Design for Software and Silicon Manufacturing",
+     "authors": [
+      "Davide Pandini {Davide Pandini Dblphaxbdg}",
+      "Giuseppe Desoli {Giuseppe Desoli Dblpdexgcjb}",
+      "Alessandro Cremonesi {Alessandro Cremonesi Dblpaexbef}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Adaptive Genetic Algorithm for Dynamically Reconfigurable Modules Allocation",
+     "authors": [
+      "Vincenzo Rana {Vincenzo Rana Dblpjfxegec}",
+      "Chiara Sandionigi {Chiara Sandionigi Dblpfbxcghc}",
+      "Marco Domenico Santambrogio {Marco D. Santambrogio Dblpjexfeig}",
+      "Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "New Tool Support and Architectures in Adaptive Reconfigurable Computing",
+     "authors": [
+      "Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}",
+      "Michael Hübner {Michael Hübner Dblpfgxcjaa}",
+      "Adam Donlin {Adam Donlin Dblpjixedee}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special Purpose Design Optimization",
+   "chairs": [
+    "Qinru Qiu {Qinru Qiu Dblpgexbbca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rate-Based Scheduling Police for QoS Flows in Networks on Chip",
+     "authors": [
+      "Aline Mello {Aline Mello Dblpifxhhig}",
+      "Ney Calazans {Ney Laert Vilar Calazans Dblpcxneylvcalazans}",
+      "Fernando Moraes {Fernando Gehm Moraes Dblpmxfernandogehmmoraes}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelized Radix-2 Scalable Montgomery Multiplier",
+     "authors": [
+      "Nan Jiang {Nan Jiang Dblpagxeeijyj}",
+      "David Harris {David Money Harris Dblpdgxfhei}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Heterogeneous Reconfigurable Functional Unit for an Adaptive Dynamic Extensible Processor",
+     "authors": [
+      "Behnam Ghavami {Behnam Ghavami Dblpdgxcjbh}",
+      "Arash Medizadeh",
+      "Morteza SahebZamani",
+      "Hossein Pedram {Hossein Pedram Dblpibxgea}",
+      "Farhad Mehdipour {Farhad Mehdipour Dblpijxgjcb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special session: Architecture Design Principles",
+   "chairs": [
+    "Juergen Becker {Jürgen Becker Dblpbxjurgenbecker}",
+    "Marco D. Santambrogio {Marco D. Santambrogio Dblpjexfeig}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Simulation of Hybrid Computer Architectures: Simulators, Methodologies, and Recommendations",
+     "authors": [
+      "Pranav Vaidya {Pranav S. Vaidya Dblpbhgxgjef}",
+      "Jaehwan Lee {Jaehwan John Lee Dblpfexdfgd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "New Parallel Programming Techniques for Hardware Design",
+     "authors": [
+      "Satnam Singh {Satnam Singh Dblpdbxdfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Efficient DSP Algorithm Development for FPGA and ASIC Technologies",
+     "authors": [
+      "Jason Calderwood"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Physical Design and Test",
+   "chairs": [
+    "Frank K. Gurkaynak {Frank K. Gürkaynak Dblpcixgchc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Incremental Placement for Structured ASICs Using the Transportation Problem",
+     "authors": [
+      "Andrew Ling {Andrew C. Ling Dblpaixdiab}",
+      "Deshanand Singh {Deshanand P. Singh Dblphexdcbf}",
+      "Stephen Brown {Stephen Dean Brown Dblpbxstephendeanbrown}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Test Data Compression and TAM Design",
+     "authors": [
+      "Julien Dalmasso {Julien Dalmasso Dblpdbxeajc}",
+      "Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}",
+      "Bruno Rouzeyr"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Gates with Hysteresis and Configurable Noise Tolerance",
+     "authors": [
+      "Kenneth Stevens {Kenneth S. Stevens Dblpeixffce}",
+      "Krishna Santhanam {Krishna Santhanam Dblpjfxijh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Signal and Image Processing",
+   "chairs": [
+    "Wei-Chung Cheng {Wei-Chung Cheng Dblpajxihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low-Power Deblocking Filter Architecture for H.264 Advanced Video Coding",
+     "authors": [
+      "Jaemoon Kim {Jaemoon Kim Dblpjcxcgib}",
+      "Sangkwon Na {Sangkwon Na Dblpifxbcgh}",
+      "Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Hazard-Free Superscalar Pipeline Fast Fourier Transform Algorithm and Architecture",
+     "authors": [
+      "Bassam Mohd {Bassam Jamil Mohd Dblpbixefej}",
+      "Adnan Aziz {Adnan Aziz Dblpfdxfdgi}",
+      "Earl Swartzlander"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient H.264 Intra Frame Coder System Design",
+     "authors": [
+      "Ilker Hamzaoglu {Ilker Hamzaoglu Dblpggxeejc}",
+      "Ozgur Tasdizen {Ozgur Tasdizen Dblpgfxecci}",
+      "Esra Sahin {Esra Sahin Dblpdexdgag}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Verification and Validation",
+   "chairs": [
+    "Byunghoo Jung {Byunghoo Jung Dblpfjxgge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Qualification of Behavioral Level Design Validation for AMS & RF SoC",
+     "authors": [
+      "Yves Joannon {Yves Joannon Dblpcaxbbdc}",
+      "Vincent Beroulle {Vincent Beroulle Dblpfbxfhhc}",
+      "Chantal Robach {Chantal Robach Dblpbfxbcfb}",
+      "Smail Tedjini {Smail Tedjini Dblpadxfaai}",
+      "Jean-Louis Carbonero {Jean-Louis Carbonéro Dblpcdxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Memory Sharing Data Size and TCP Connections in the Performance of a Reconfigurable Hardware-based Architecture for TCP/IP Stack",
+     "authors": [
+      "Jean Carlo Hamerski {Jean Carlo Hamerski Dblpadxeifd}",
+      "Everton Reckziegel {Everton Reckziegel Dblpfdxcci}",
+      "Fernanda Kastensmidt {Fernanda Lima Kastensmidt Dblplxfgdlimakastensmidt}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of Hardware Emulation on the Verification Quality Improvement",
+     "authors": [
+      "Youssef Serrestou {Youssef Serrestou Dblpddxeigb}",
+      "Vincent Beroulle {Vincent Beroulle Dblpfbxfhhc}",
+      "Chantal Robach {Chantal Robach Dblpbfxbcfb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Estimation and Evaluation",
+   "chairs": [
+    "Yunsi Fei {Yunsi Fei Dblpghxfggh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Estimation of Software “Energy Consumption Using IPI (Inter-Prefecth Interval) Energy Model",
+     "authors": [
+      "Jungsoo Kim {Jungsoo Kim Dblpifxejdi}",
+      "Kyungsu Kang {Kyungsu Kang Dblpjbxffbf}",
+      "Heejun Shim {Heejun Shim Dblpigxdgfg}",
+      "Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Power Optimization for Conditional Task Graphs in DVS Enabled Multiprocessor Systems",
+     "authors": [
+      "Parth Malani {Parth Malani Dblpiaxbacf}",
+      "Prakash Mukre {Prakash Mukre Dblpfdxghbf}",
+      "Qinru Qiu {Qinru Qiu Dblpgexbbca}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Minimum-Latency Block-Serial Architecture of a Decoder for IEEE 802.11n LDPC Codes",
+     "authors": [
+      "Massimo Rovini {Massimo Rovini Dblpajxbhbd}",
+      "Giuseppe Gentile {Giuseppe Gentile Dblpjdxchgd}",
+      "Francesco Rossi {Francesco Rossi Dblpidxbaii}",
+      "Luca Fanucci {Luca Fanucci Dblpcfxbdji}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New Devices for Mixed Signal",
+   "chairs": [
+    "Salvador Mir {Salvador Mir Dblphixgbgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Full Custom Design of a Three-Stage Amplifier with 5500MHz·pF/mW Performance in 0.18um CMOS",
+     "authors": [
+      "Run Chen {Run Chen Dblpcdxbbfc}",
+      "Liyuan Liu {Liyuan Liu Dblpagxbgce}",
+      "Dongmei Li {Dongmei Li Dblpchxbbdb}",
+      "Zhihua Wang {Zhihua Wang Dblpggxgiacyb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A 128dB Dynamic Range 1kHz Bandwidth Wereo ADC with 114dB THD",
+     "authors": [
+      "Yuqing Yang {YuQing Yang Dblpfcxcgea}",
+      "Sculley Terry",
+      "Jacob Abraham {Jacob Abraham Dblpdgxbbjg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Low Power Design",
+   "chairs": [
+    "Jaehwan Lee {Jaehwan John Lee Dblpfexdfgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Bit-sliced, Scalable and Unified Montgomery Multiplier Architecture for RSA and ECC",
+     "authors": [
+      "Sudhakar M",
+      "Kamala R.V",
+      "Srinivas M.B"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Low Power On-Chip Thermal Sensors Based on Wires",
+     "authors": [
+      "Basab Datta {Basab Datta Dblpadxcefh}",
+      "Wayne Burleson {Wayne P. Burleson Dblpbxwaynepburleson}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Power CAM with 12-Transistor Design Cell",
+     "authors": [
+      "Saleh Abdel-Hafeez {Saleh Abdel-Hafeez Dblpcexchie}",
+      "Shadi M Harb {Shadi M. Harb Dblpddxbbia}",
+      "William R Eisenstadt {William R. Eisenstadt Dblpdgxffeb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Improvement of Dual Rail Logic as a Countermeasure Against DPA",
+     "authors": [
+      "Alin Razafindraibe {Alin Razafindraibe Dblpcgxgief}",
+      "Michel Robert {Michel Robert Dblpcdxgcaj}",
+      "Philippe Maurine {Philippe Maurine Dblpdcxcieg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A VHDL-Based Approach for Fast and Accurate Energy Consumption Estimations",
+     "authors": [
+      "César Marcon {César A. M. Marcon Dblpbdxgfba}",
+      "Fabiano Hessel {Fabiano Hessel Dblpddxfgei}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Circuit Prospects of DGFET: Variable Gain Differential Amplifier and a Schmitt Trigger with Adjustable Hysteresis",
+     "authors": [
+      "Srimoyee Sen {Srimoyee Sen Dblpccxbefd}",
+      "Urmimala Roy {Urmimala Roy Dblpjdxfedf}",
+      "Chaitanya Kshirsagar {Chaitanya Kshirsagar Dblpfbxgihh}",
+      "Navakanta Bhat {Navakanta Bhat Dblpibxchbh}",
+      "Chandan Sarkar {Chandan Kumar Sarkar Dblpfcxfgd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "High Speed SOC Design for Blowfish Cryptographic Algorithm",
+     "authors": [
+      "Brian Cody {Brian Cody Dblpcjxfji}",
+      "Justin Madigan {Justin Madigan Dblpdfxdeid}",
+      "Spencer MacDonald {Spencer MacDonald Dblpgexbhia}",
+      "Kenneth Hsu {Kenneth W. Hsu Dblpfdxegg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Implementing Cellular Automata Modeled Applications into Network-on-Chip Platform",
+     "authors": [
+      "Nikolaos Zompakis {Nikolaos Zompakis Dblpfdxgieg}",
+      "Lazaros Papadopoulos {Lazaros Papadopoulos Dblpcjxdaej}",
+      "George Syrakoulis",
+      "Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Optimum IR Drop Models for Estimation of Metal Resource Requirements for Power Distribution Network",
+     "authors": [
+      "Rishi Bhooshan {Rishi Bhooshan Dblpiexbaai}",
+      "Bindu Rao {Bindu P. Rao Dblpdbxhjg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Impact of Task Migration in NoC-based MPSoCs for Soft Real-time Applications",
+     "authors": [
+      "Eduardo Wenzel Brião {Eduardo Wenzel Brião Dblpgbxbbcd}",
+      "Daniel Barcelos {Daniel Barcelos Dblpidxfjcc}",
+      "Fabio Wronski {Fabio Wronski Dblphcxedja}",
+      "Flavio Rech Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Flexible Design Flow for a Low Power RFID Tag",
+     "authors": [
+      "José Carlos Palma {José Carlos S. Palma Dblpcjxbech}",
+      "César Marcon {César A. M. Marcon Dblpbdxgfba}",
+      "Fabiano Hessel {Fabiano Hessel Dblpddxfgei}",
+      "Eduardo Bezzerra"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Co-Synthesis of Custom On-Chip Bus and Memory for MPSoC Architectures",
+     "authors": [
+      "Sujan Pandey {Sujan Pandey Dblppxsujanpandey}",
+      "Christian Genz {Christian Genz Dblpabxejde}",
+      "Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "An HDTV H.264 Deblocking Filter in FPGA with RGB Video Output",
+     "authors": [
+      "Vagner Rosa {Vagner S. Rosa Dblpgjxedci}",
+      "Altamiro Susin {Altamiro Amadeu Susin Dblpaaxefcj}",
+      "Sergio Bampi {Sergio Bampi Dblpiexfgjd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Efficient Timing Closure with a Transistor Level Design Flow",
+     "authors": [
+      "Cristiano Lazzar123i",
+      "Cristiano Santos2",
+      "Adriel Ziesemer1",
+      "Lorena Anghel3",
+      "Rico Reis1 ; 2CEITEC: 3TIMA Lab-INPG)"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Hybrid Multiplierless FIR Filters Based on NEDA",
+     "authors": [
+      "Jose Luis Tecpanecatl-Xihuitl {Jose Luis Tecpanecatl-Xihuitl Dblpecxebbg}",
+      "Ruth Aguilar-Ponce {Ruth Aguilar-Ponce Dblpedxeabj}",
+      "Magdy Bayoumi {Magdy A. Bayoumi Dblpbxmagdyabayoumi}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Genetic Algorithm Based Heuristic Technique for Power Constrained Test Scheduling in Core-Based SOCs",
+     "authors": [
+      "Chandan Giri {Chandan Giri Dblpjgxdhdb}",
+      "Soumojit Sarkar {Soumojit Sarkar Dblpaaxdiae}",
+      "Santanu Chattopadhyay {Santanu Chattopadhyay Dblphdxeibf}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxdiae": "00/3804",
+  "Dblpaaxefcj": "00/4529",
+  "Dblpabxeabc": "01/4012",
+  "Dblpabxejde": "01/4934",
+  "Dblpacxhacb": "02/7021",
+  "Dblpadxcefh": "03/2457",
+  "Dblpadxeifd": "03/4853",
+  "Dblpadxfaai": "03/5008",
+  "Dblpaexbef": "04/145",
+  "Dblpaexcegi": "04/2468",
+  "Dblpagxbgce": "06/1624",
+  "Dblpagxeeijyj": "06/4489-9",
+  "Dblpahxbgf": "07/165",
+  "Dblpaixdiab": "08/3801",
+  "Dblpajxbhbd": "09/1713",
+  "Dblpajxihg": "09/876",
+  "Dblpaxdavidatienza": "a/DavidAtienza",
+  "Dblpbbxfbhb": "11/5171",
+  "Dblpbdxgfba": "13/6510",
+  "Dblpbexedhb": "14/4371",
+  "Dblpbfxbcfb": "15/1251",
+  "Dblpbfxgeie": "15/6484",
+  "Dblpbfxgigd": "15/6863",
+  "Dblpbgixfjjc": "168/5992",
+  "Dblpbgxbcgb": "16/1261",
+  "Dblpbhgxgjef": "176/6945",
+  "Dblpbixefej": "18/4549",
+  "Dblpbjxdaea": "19/3040",
+  "Dblpbxjurgenbecker": "b/JurgenBecker",
+  "Dblpbxmagdyabayoumi": "b/MagdyABayoumi",
+  "Dblpbxstephendeanbrown": "b/StephenDeanBrown",
+  "Dblpbxwaynepburleson": "b/WaynePBurleson",
+  "Dblpcaxbbdc": "20/1132",
+  "Dblpcaxehhg": "20/4776",
+  "Dblpcbxgeab": "21/6401",
+  "Dblpccxbefd": "22/1453",
+  "Dblpcdxbbfc": "23/1152",
+  "Dblpcdxfed": "23/543",
+  "Dblpcdxgbfg": "23/6156",
+  "Dblpcdxgcaj": "23/6209",
+  "Dblpcexchie": "24/2784",
+  "Dblpcexggdd": "24/6633",
+  "Dblpcexggdi": "24/6638",
+  "Dblpcfxbdji": "25/1398",
+  "Dblpcfxfcbe": "25/5214",
+  "Dblpcgxcij": "26/289",
+  "Dblpcgxgcag": "26/6206",
+  "Dblpcgxgief": "26/6845",
+  "Dblpchxbbdb": "27/1131",
+  "Dblpchxdhjd": "27/3793",
+  "Dblpcixgchc": "28/6272",
+  "Dblpcjxbech": "29/1427",
+  "Dblpcjxdaej": "29/3049",
+  "Dblpcjxfji": "29/598",
+  "Dblpcxneylvcalazans": "c/NeyLVCalazans",
+  "Dblpdaxcgib": "30/2681",
+  "Dblpdaxefgb": "30/4561",
+  "Dblpdbxbjbd": "31/1913",
+  "Dblpdbxdfd": "31/353",
+  "Dblpdbxeajc": "31/4092",
+  "Dblpdbxhjg": "31/796",
+  "Dblpdcxcieg": "32/2846",
+  "Dblpddxbbia": "33/1180",
+  "Dblpddxeigb": "33/4861",
+  "Dblpddxfgei": "33/5648",
+  "Dblpdexbhdc": "34/1732",
+  "Dblpdexdgag": "34/3606",
+  "Dblpdexgcjb": "34/6291",
+  "Dblpdfxdeid": "35/3483",
+  "Dblpdfxgcei": "35/6248",
+  "Dblpdgxbbjg": "36/1196",
+  "Dblpdgxcjbh": "36/2917",
+  "Dblpdgxffeb": "36/5541",
+  "Dblpdgxfhei": "36/5748",
+  "Dblpdhgxgfgg": "376/6566",
+  "Dblpdixfcai": "38/5208",
+  "Dblpdxrolfdrechsler": "d/RolfDrechsler",
+  "Dblpeaxbgic": "40/1682",
+  "Dblpebxffja": "41/5590",
+  "Dblpecxebbg": "42/4116",
+  "Dblpedxdhgi": "43/3768",
+  "Dblpedxeabj": "43/4019",
+  "Dblpehxddb": "47/331",
+  "Dblpehxfaja": "47/5090",
+  "Dblpeixffce": "48/5524",
+  "Dblpejxcijg": "49/2896",
+  "Dblpfaxgfaj": "50/6509",
+  "Dblpfbxcghc": "51/2672",
+  "Dblpfbxcjfj": "51/2959",
+  "Dblpfbxfhhc": "51/5772",
+  "Dblpfbxgihh": "51/6877",
+  "Dblpfcxcgea": "52/2640",
+  "Dblpfcxfgd": "52/563",
+  "Dblpfdxcci": "53/228",
+  "Dblpfdxecjd": "53/4293",
+  "Dblpfdxegg": "53/466",
+  "Dblpfdxfdgi": "53/5368",
+  "Dblpfdxghbf": "53/6715",
+  "Dblpfdxgieg": "53/6846",
+  "Dblpfexdfgd": "54/3563",
+  "Dblpfgxcjaa": "56/2900",
+  "Dblpfhxgbic": "57/6182",
+  "Dblpfhxifj": "57/859",
+  "Dblpfixccdf": "58/2235",
+  "Dblpfjxeajc": "59/4092",
+  "Dblpfjxgge": "59/664",
+  "Dblpgaxefec": "60/4542",
+  "Dblpgbxbbcd": "61/1123",
+  "Dblpgexbbca": "64/1120",
+  "Dblpgexbhia": "64/1780",
+  "Dblpgexegce": "64/4624",
+  "Dblpgfxecci": "65/4228",
+  "Dblpggxeejc": "66/4492",
+  "Dblpggxgiacyb": "66/6802-1",
+  "Dblpghxceg": "67/246",
+  "Dblpghxfggh": "67/5667",
+  "Dblpgixhfi": "68/758",
+  "Dblpgjxedci": "69/4328",
+  "Dblphaxbdg": "70/136",
+  "Dblphcxedja": "72/4390",
+  "Dblphdxeibf": "73/4815",
+  "Dblphexdcbf": "74/3215",
+  "Dblphexghfe": "74/6754",
+  "Dblphixgbgi": "78/6168",
+  "Dblphjxbfeb": "79/1541",
+  "Dblphjxghhe": "79/6774",
+  "Dblpiaxbacf": "80/1025",
+  "Dblpiaxbbi": "80/118",
+  "Dblpibxchbh": "81/2717",
+  "Dblpibxcjea": "81/2940",
+  "Dblpibxgajh": "81/6097",
+  "Dblpibxgea": "81/640",
+  "Dblpidxbaii": "83/1088",
+  "Dblpidxfjcc": "83/5922",
+  "Dblpidxibh": "83/817",
+  "Dblpiexbaai": "84/1008",
+  "Dblpiexcihb": "84/2871",
+  "Dblpiexfgjd": "84/5693",
+  "Dblpifxbcgh": "85/1267",
+  "Dblpifxejdi": "85/4938",
+  "Dblpifxhhig": "85/7786",
+  "Dblpigxdgfg": "86/3656",
+  "Dblpihxdhij": "87/3789",
+  "Dblpiixefch": "88/4527",
+  "Dblpiixgacf": "88/6025",
+  "Dblpijxgjcb": "89/6921",
+  "Dblpjbxcbad": "91/2103",
+  "Dblpjbxffbf": "91/5515",
+  "Dblpjcxbdfd": "92/1353",
+  "Dblpjcxcgib": "92/2681",
+  "Dblpjdxchgd": "93/2763",
+  "Dblpjdxfedf": "93/5435",
+  "Dblpjexfeig": "94/5486",
+  "Dblpjexgjef": "94/6945",
+  "Dblpjfxegec": "95/4642",
+  "Dblpjfxijh": "95/897",
+  "Dblpjgxdhdb": "96/3731",
+  "Dblpjgxehbb": "96/4711",
+  "Dblpjgxfcjc": "96/5292",
+  "Dblpjixbhee": "98/1744",
+  "Dblpjixedee": "98/4344",
+  "Dblpjixfbe": "98/514",
+  "Dblplxfgdlimakastensmidt": "l/FGdLimaKastensmidt",
+  "Dblpmxfernandogehmmoraes": "m/FernandoGehmMoraes",
+  "Dblppxsujanpandey": "p/SujanPandey",
+  "Dblprxflaviorechwagner": "r/FlavioRechWagner",
+  "Dblprxradaluzreis": "r/RAdaLuzReis",
+  "Dblpsxdimitriossoudris": "s/DimitriosSoudris",
+  "Dblpsxksiozios": "s/KSiozios",
+  "Dblpsxluismiguelsilveira": "s/LuisMiguelSilveira",
+  "Dblptxjoseptorrellas": "t/JosepTorrellas"
+ }
+}

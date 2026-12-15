@@ -1,4 +1,4 @@
-# VLSI-SoC 2003
+# VLSI-SoC (IFIP VLSI) 2003
 # source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/2003soc) and https://dblp.org/db/conf/vlsi/ (conf/vlsi/2003socs)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
 # All papers of the proceedings, in the order of their first pages.

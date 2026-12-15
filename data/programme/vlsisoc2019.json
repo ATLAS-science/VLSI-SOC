@@ -1,0 +1,452 @@
+{
+ "year": 2019,
+ "source": "https://vlsi-soc.pe/program.html and the programme https://vlsi-soc.pe/download/VLSI-SOC2019_Program.pdf (copies on https://web.archive.org/)",
+ "read": "2026-12-15",
+ "note": "The industry panel, the PhD Forum and the Student Forum are named in the programme without people.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [
+    "Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}",
+    "Pierre Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}",
+    "Victor Grimblatt {Victor Grimblatt Dblpceexhhad}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Open, Secure, Near-Sensor Analytics: A Parallel Ultra-Low Power (PULP) Approach",
+     "authors": [
+      "Luca Benini {Luca Benini Dblpbxlucabenini}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Solving Scalability Problems in EDA by Using Optimization and Machine Learning",
+     "authors": [
+      "Laleh Behjat {Laleh Behjat Dblpebxbidg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Electronic Design Automation and Machine Learning Hardware",
+     "authors": [
+      "Raul Camposano {Raul Camposano Dblpfbxbfab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [
+    "Carlos Silva-Cárdenas {Carlos Silva Cárdenas Dblphfxfded}",
+    "Ricardo Reis {Ricardo Reis Dblprxradaluzreis}",
+    "Maciej Ogorzalek {Maciej Ogorzalek Dblpcaxgeed}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Designing Application Specific Machine Learning/Deep Learning Cores",
+     "authors": [
+      "Claudionor Coelho {Claudionor Coelho Dblpcxclaudionorjncoelhojr}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "5G Radio Frequency Front-End: be wide-band, be low-power, be low-cost!",
+     "authors": [
+      "Francois Rivet {Francois Rivet Dblpibxbadce}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Dance Partner Robots and a Co-worker Robot PaDY",
+     "authors": [
+      "Kazuhiro Kosuge Tohoku University"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Innovations in IC Design in FDSOI CMOS",
+   "chairs": [
+    "Andrei Vladimirescu {Andrei Vladimirescu Dblpijxbiij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New design of analog and mixed-signal cells using back-gate cross-coupled structure Gilles Jacquemod and Zhaopeng Wei",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Distributed Body-Biasing Strategy for Asynchronous Circuits Laurent Fesquet, Yoan Decoudu, Alexis R. Iga, Thiago Ferreira de Paiva Leite, Otto Rolloff, Mamadou Diallo, Rodrigo Possamai Bastos, Katell Morin-Allory and Sylvain Engels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Benefits of an FD-SOI Feature: Optimal Power Budget of Wireless Links through Phase Noise Tuning Yann Deval, Andreia Cathelin, R. Guillaume, A. Ait Ihda, H. Lapuyade and Francois Rivet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Does FDSOI bring added value for new connectivity challenges? Didier Belot",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer-Aided Design",
+   "chairs": [
+    "Srinivas Katkoori {Srinivas Katkoori Dblpabxeabc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated Synthesis of Multi-Port Memories and Control Hunter Nichols, Michael Grimes, Jennifer Sowash, Jesse Cirimelli-Low and Matthew Guthaus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Arithmetic Circuit Design Using a Fast and Scalable Method Qi Lu, Amir Masoud Gharehbaghi and Masahiro Fujita",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An ILP-based Optimization Method for Radiation Hardened Register and ECC Mixed Architectures Keisuke Inoue",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems for Signal Processing and Communications",
+   "chairs": [
+    "H. Fatih Ugurdag {H. Fatih Ugurdag Dblpccxcifb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Associativity-Agnostic in-Cache Computing Architecture Optimized for Multiplication Marco Rios, William Simon, Alexandre Levisse, Marina Zapater and David Atienza",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Considerations for Selection Networks Kenneth Peter, Lars Svensson, Christoffer Fougstedt and Per Larsson-Edefors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Mixed-Signal Offset-Compensation System for Multi-Gbit/s Optical Receiver Frontends Laszlo Szilagyi, Jan Pliva, Ronny Henker and Frank Ellinger",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lossless Look-Up Table Compression for Hardware Implementation of Transcendental Functions Y. Serhan Gener, Sezer Goren and H. Fatih Ugurdag",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Variability, Reliability and Test - 1",
+   "chairs": [
+    "Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software-Based Self-Test for Transition Faults: a Case Study Matteo Sonza Reorda, Michelangelo Grosso, Salvatore Rinaudo and Andrea Casalino",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation-Independent Functional Test Generation for RISC Microprocessors Adeboye Stephen Oyeniran, Raimund Ubar, Maksim Jenihhin and Jaan Raik",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimum Energy FinFET Schmitt Trigger Design Considering Process Variability Leonardo Moraes, Cristina Meinhardt, Alexandra Lackmann Zimpeck and Ricardo Reis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Silicon-Proven Multiprocessor SoC Design Strategies",
+   "chairs": [
+    "Gerhard Fettweis {Gerhard P. Fettweis Dblpfxgfettweis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Challenges and Solutions for Future-Proof Embedded Vision and AI Processors Yankin Tanurhan, Tom Michiels, Eino Jacobs, Joep Boonstra, Chuck Pilkington and Pierre Pauli",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.80 pJ/flop, 1.24 Tflop/sW 8-to-64 bit Transprecision Floating-Point Unit for a 64 bit RISC-V Processor in 22 nm FD-SOI Stefan Mach, Fabian Schuiki, Florian Zaruba and Luca Benini",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "KAVUAKA: A Low Power Application Specific Hearing Aid Processor Lukas Gerlach, Guillermo Paya-Vaya and Holger Blume",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "5G-and-Beyond Scalable Machines Francisco Veirano, Pablo Pérez, Sebastián Besio, Pablo Castro, Fernando Silveira,",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Embedded Systems Design",
+   "chairs": [
+    "Michael Huebner {Michael Hübner Dblpfgxcjaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SURF: Self-aware Unified Runtime Framework for Parallel Programs on Heterogeneous Mobile Architectures Chenying Hsieh, Ardalan Amiri Sani and Nikil Dutt",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Arbitrary-Precision Convolutional Neural Networks on Low-Power IoT Processors Valentino Peluso, Matteo Grimaldi and Andrea Calimera",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Prototyping",
+   "chairs": [
+    "Graziano Pravadelli {Graziano Pravadelli Dblpiexcaeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Engineering of an Effective Automatic Dynamic Assertion Mining Platform Tara Ghasempouri, Jan Malburg, Alessandro Danese, Graziano Pravadelli, Goerschwin Fey and Jaan Raik",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SEARS: A Statistical Error and Redundancy Analysis Simulator Atishay, Ankit Gupta, Rashmi Sonawat, Helik Kanti Thacker and Prasanth B",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-intrusive Fault Injection Techniques for Efficient Soft Error Vulnerability Analysis Vitor Bandeira, Felipe Rosa, Ricardo Reis and Luciano Ost",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain-Specific Architecture for IMU Array Data Fusion Owais Waheed and Ibrahim Elfadel",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Low-power and Analog IC Design",
+   "chairs": [
+    "Alberto Macii {Alberto Macii Dblpjgxiig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Impact of Turbo Frequency on the Energy, Performance, and Aging of Parallel Applications Arthur Lorenzon, Sandro Matheus Marques, Thiarles Soares Medeiros, Fábio Rossi, Marcelo Caggiani Luizelli, Antonio Carlos Schneider Beck Filho and Alessandro Girardi",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of a Comparator Based Mixed-Signal Control Loop in 28 nm CMOS Florian Protze, Martin Kreißig and Frank Ellinger",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Technologies",
+   "chairs": [
+    "Ian O'Connor {Ian O'Connor Dblpaexbcji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Product Engine for Energy-Efficient Execution of Binary Neural Networks Using Resistive Memories Joao Vieira, Edouard Giacomin, Yasir Mahmood Qureshi, Marina Zapater, Xifan Tang, Shahar Kvatinsky, David Atienza and Pierre-Emmanuel Gaillardon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Sizing of a Scalable SRAM In-Memory Computing Tile Based Architecture Roman Gauchi, Maha Kooli, Pascal Vivet, Jean-Philippe Noel, Edith Beigné, Subhasish Mitra and Henri-Pierre Charles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Predictive Process Design Kit for Three-Independent-Gate Field-Effect Transistors Ganesh Gore, Patsy Cadareanu, Edouard Giacomin and Pierre-Emmanuel Gaillardon",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware Security",
+   "chairs": [
+    "Odysseas G. Koufopavlou {Odysseas G. Koufopavlou Dblpicxcgcf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hardware-based Framework for Secure Firmware Updates on Embedded Systems Solon Falas, Charalambos Konstantinou and Maria K. Michael",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Attacking Real-time MPSoCs:Preemptive NoCs are Vulnerable Bruno Endres Forlin, Cezar Rodolfo Wedig Reinbrecht and Johanna Sepulveda 16:00 Clossing session (Hall Machu Picchu)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Variability, Reliability and Test - 2",
+   "chairs": [
+    "Salvador Mir {Salvador Mir Dblphixgbgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation of SET under Process Variability on FinFET Multi-level Design Leonardo H. Brendler, Alexandra L. Zimpeck, Cristina Meinhardt and Ricardo Reis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simplified Layout-Level method for Single Event Transient Faults Susceptibility on Logic Gates Rafael Schvittz, Denis Franco, Paulo F. Butzen and Leomar Rosa Jr",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An NBTI-Aware Digital Low-Dropout Regulator with Adaptive Gain Scaling Control Soner Seckiner, Longfei Wang and Selcuk Kose",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine learning for SoC Design",
+   "chairs": [
+    "Luc Claesen {Luc Claesen Dblpghxfaei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Machine Learning-Based Framework for Throughput Estimation of Time-Varying Applications in Multi-Core Servers Arman Iranfar, Wellington Silva De Souza, Marina Zapater, Katzalin Olcoz, Samuel Xavier-de-Souza and David Atienza",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CongestionNet : Routing Congestion Prediction Using Deep Graph Neural Networks Robert Kirby, Saad Godil, Rajarshi Roy and Bryan Catanzaro 16:00 Closing session (Hall Machu Picchu)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Functional Verification of Hardware Dividers using Algebraic Model",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Reduced-Code Techniques for On-Chip Static Linearity Test of SAR ADCs",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Micro-Code-Based Hardware Architecture of Integer Motion Estimation for HEVC",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Lightweight Efficient Simeck32/64 Crypto-Core Designs and Implementations, for IoT Security",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Fast extraction of predictive models for integrated circuits using n-performance Pareto fronts",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Knapsack Methodology for Hardware-based DMR Protection against Soft Errors in Superscalar Out-of-Order Processors",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A 47nW, 0.7-3.6V wide Supply Range, Resistor Based Temperature Sensor for IoT Applications",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Optimizing an Architecture with Software Pipelining Strategies",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Bottom-Up Approach for High Speed SRAM Word-line Buffer Insertion Optimization",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Exploiting Approximate Computing to Increase System Lifetime",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Double Data Rate Dynamic Edge-Coded Signaling for Low-Power IoT Communication",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Byte-aware Floating-point Operations through a UNUM Computing Unit",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Exploring area and total wirelength using a cell merging technique",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "On NBTI-induced Aging Analysis in IEEE 1687 Reconfigurable Scan Networks",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards an Embedded and Real-Time Joint Human-Machine Monitoring Framework: Dataset Optimization Techniques for Anomaly Detection",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxeabc": "01/4012",
+  "Dblpaexbcji": "04/1298",
+  "Dblpbxlucabenini": "b/LucaBenini",
+  "Dblpcaxgeed": "20/6443",
+  "Dblpccxcifb": "22/2851",
+  "Dblpceexhhad": "244/7703",
+  "Dblpcxclaudionorjncoelhojr": "c/ClaudionorJNCoelhoJr",
+  "Dblpdxgdemicheli": "d/GDeMicheli",
+  "Dblpebxbidg": "41/1836",
+  "Dblpeixjfbd": "48/9513",
+  "Dblpfbxbfab": "51/1501",
+  "Dblpfgxcjaa": "56/2900",
+  "Dblpfxgfettweis": "f/GFettweis",
+  "Dblpghxfaei": "67/5048",
+  "Dblphfxfded": "75/5343",
+  "Dblphixgbgi": "78/6168",
+  "Dblpibxbadce": "81/10324",
+  "Dblpicxcgcf": "82/2625",
+  "Dblpiexcaeh": "84/2047",
+  "Dblpijxbiij": "89/1889",
+  "Dblpjgxiig": "96/886",
+  "Dblprxmatteosonzareorda": "r/MatteoSonzaReorda",
+  "Dblprxradaluzreis": "r/RAdaLuzReis"
+ }
+}

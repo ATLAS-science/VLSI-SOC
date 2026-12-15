@@ -1,0 +1,75 @@
+{
+ "year": 2012,
+ "source": "http://vlsisoc2012.soe.ucsc.edu/program (copy on https://web.archive.org/)",
+ "read": "2026-12-15",
+ "note": "Keynotes, the embedded tutorial and the panel organizer from the conference programme page. The session schedule was a separate file that is not archived; the special sessions (Memristive Computing, organizer Sung-Mo Kang; Open Source Tools and Methodologies for Research, organizer Jose Renau) list no talks there.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Design and Testing Strategies for Modular 3D-Multiprocessor Systems Using Die-level TSV Technology",
+     "authors": [
+      "Yusuf Leblebici {Yusuf Leblebici Dblplxyusufleblebici}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "A roadmap for DFM and Physical Design at the limits of IC scaling",
+     "authors": [
+      "Luigi Capodieci {Luigi Capodieci Dblpbjxggbf}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "High Performance Ray Tracing: Implications for System Architectures",
+     "authors": [
+      "Erik Brunvand {Erik Brunvand Dblpjfxchih}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Embedded tutorial: Silicon Photonics Circuits and Architectures for Many-Core Systems",
+   "chairs": [
+    "Ajay Joshi {Ajay Joshi Dblpcdxdcja}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Silicon Photonics Circuits and Architectures for ManyCore Systems",
+     "authors": [
+      "Ajay Joshi {Ajay Joshi Dblpcdxdcja}",
+      "Ron Ho {Ron Ho Dblpdfxcdid}",
+      "Matthew Farrens"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [
+    "Sergio Bampi {Sergio Bampi Dblpiexfgjd}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Analog VLSI Design at the End of CMOS Scaling: What is ahead?",
+     "authors": [
+      "Sergio Bampi {Sergio Bampi Dblpiexfgjd}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbjxggbf": "19/6615",
+  "Dblpcdxdcja": "23/3290",
+  "Dblpdfxcdid": "35/2383",
+  "Dblpiexfgjd": "84/5693",
+  "Dblpjfxchih": "95/2787",
+  "Dblplxyusufleblebici": "l/YusufLeblebici"
+ }
+}
