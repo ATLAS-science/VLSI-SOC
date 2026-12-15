@@ -25,7 +25,8 @@ Input files (made once from open sources; they are not kept in this repository):
              Made from the dblp XML dump (https://dblp.org/xml/): conf/vlsi/ (https://dblp.org/db/conf/vlsi/)
              and, for 1999 and 2001, conf/ifip10-5/ (https://dblp.org/db/conf/ifip10-5/).
   extra tsv  rows like the dblp tsv for papers that dblp lacks (key "doi:<doi>"), from Crossref:
-             VLSI 97 (Gramado) and the IEEE proceedings of VLSI-SoC 2009, and three single papers.
+             VLSI 97 (Gramado) and the IEEE proceedings of VLSI-SoC 2009, and three single papers;
+             VLSI 95 (Chiba): pages 697-856 of the joint book of ASP-DAC 95, CHDL 95 and VLSI 95 (25 papers).
              An author may have no dblp id ("Name#"): such a person is written by name only.
 
 Run:  python3 tools/import_dblp.py --dblp dblp-vlsi.tsv --extra extra-vlsi.tsv
@@ -172,11 +173,23 @@ def main():
         if src:
             head += [f"# source: {src}",
                      "#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)"]
-        if crossref:
+        if crossref and year == 1995:
+            head += [f"# source: Crossref (https://api.crossref.org/), read 2026-12-15: {crossref} papers that dblp does not list",
+                     "#   Most names are printed with initials only. A person is joined to a dblp person when a dblp record of",
+                     "#   1989-2002 has that name together with a co-author of the paper; the others are written by name only."]
+        elif crossref:
             head += [f"# source: Crossref (https://api.crossref.org/), read 2026-12-15: {crossref} papers that dblp does not list",
                      "#   A person is joined to a dblp person when exactly one VLSI-SoC author of the years around it, or",
                      "#   exactly one dblp person, has a fitting name; the others are written by name only."]
-        if main_recs:
+        if year == 1995:
+            head += ["# The IEEE book of 1995 holds three conferences held together in Chiba: ASP-DAC 95, CHDL 95 and VLSI 95.",
+                     "#   Its records do not say which paper belongs to which conference. The VLSI 95 part is pages 697-856:",
+                     "#   the list of VLSI 95 best paper candidates (p. xxii, https://doi.org/10.1109/ASPDAC.1995.486192) names",
+                     "#   papers of its sessions V-2 to V-7 on pages 699-791, and the pages before 697 hold the papers of the",
+                     "#   ASP-DAC 95 and CHDL 95 candidate lists. Only these 25 papers are shown here."]
+        if year == 1995:
+            head.append("# The papers of VLSI 95, in the order of their first pages.")
+        elif main_recs:
             head.append("# All papers of the proceedings, in the order of their first pages.")
         else:
             head.append("# GAP: the proceedings of the conference itself are in no bibliographic database; the papers here are"
