@@ -1,4 +1,4 @@
-# VLSI-SoC 2016
+# VLSI-SoC (IFIP VLSI) 2016
 # source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/2016soc) and https://dblp.org/db/conf/vlsi/ (conf/vlsi/2016socs)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
 # All papers of the proceedings, in the order of their first pages.
@@ -16,6 +16,9 @@
 # extended version in the Springer book, shown once: Logic Synthesis for Silicon and Beyond-Silicon Multi-gate Pass-Logic Circuits
 # extended version in the Springer book, shown once: Logic with Unipolar Memristors - Circuits and Design Methodology
 # front matter, not a paper: Foreword
+# programme: http://ati.ttu.ee/vlsi-soc2016/index.php?page=38 (copy on https://web.archive.org/) (read 2026-12-15)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 3 talks only in the programme, 48 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Keynotes from the conference site. The programme page of the site is not archived, so sessions and chairs are not known.
 Opportunistic circuit-switching for energy efficient on-chip networks | Yuan He {Yuan He Dblpbbxbhdfyc}; Masaaki Kondo {Masaaki Kondo Dblphfxgghe}
 Low-latency approximate matrix inversion for high-throughput linear pre-coders in massive MIMO | Syed Mohsin Abbas {Syed Mohsin Abbas Dblpbejxaddg}; Chi-Ying Tsui {Chi-Ying Tsui Dblpcgxbhdh}
 Fast dynamic fault injection for virtual microcontroller platforms | Peer Adelt {Peer Adelt Dblpbjbxgigi}; Bastian Koppelmann {Bastian Koppelmann Dblpbecxhjbg}; Wolfgang Müller {Wolfgang Müller Dblpmxwmullerd}; Markus Becker {Markus Becker Dblpgdxejdeyb}; Bernd Kleinjohann {Bernd Kleinjohann Dblpaaxchbh}; Christoph Scheytt {Christoph Scheytt Dblphhxjej}
@@ -64,3 +67,7 @@ A passive equalizer and its design methodology for global interconnects in VLSIs
 Online digital compensation Method for AMR sensors | Andreina Zambrano {Andreina Zambrano Dblpbghxfcbh}; Hans G. Kerkhoff {Hans G. Kerkhoff Dblpbjxgfbf}
 Co-optimization of fault tolerance, wirelength and temperature mitigation in TSV-based 3D ICs | Yi Zhao {Yi Zhao Dblpfbxebdiyb}; S. Saqib Khursheed {S. Saqib Khursheed Dblpifxedbg}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}; Zhiwen Zhao {Zhiwen Zhao Dblpadxbaieh}
 Redesigning software and systems for non-volatile processors on self-powered devices | Mengying Zhao {Mengying Zhao Dblphdxbbegh}; Keni Qiu {Keni Qiu Dblpbdcxibgd}; Yuan Xie {Yuan Xie Dblpxxyuanxie}; Jingtong Hu {Jingtong Hu Dblpdhxdeab}; Chun Jason Xue {Chun Jason Xue Dblpxxchunjasonxue}
+@session Keynotes | 
+@keynote Emerging Trends in Nano-Architectures | Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+@keynote From FinFETs to Monolithic 3D Integration | Niraj K. Jha {Niraj K. Jha Dblpjxnirajkjha}
+@keynote From reliability to SoC-level fault management | Artur Jutman {Artur Jutman Dblpbgxddeb}

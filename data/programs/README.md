@@ -46,3 +46,13 @@ In these files every person is written `Name {Name Dblp<letters>}`, for example
 dblp person id written in letters (digits 0-9 -> a-j, "/" -> x, "-" -> y). So two people
 with one name (dblp: "Gang Li 0015", "Gang Li 0001") stay two circles, and one person whose
 name is printed in two ways stays one circle.
+
+## Programmes
+
+The conference programme of a year, where one was found, is kept in
+[`data/programme/vlsisoc<year>.json`](../programme/) (sessions, chairs, keynotes, tutorials,
+panels, special-session talks and posters, with the source and the date it was read).
+`tools/add_programme.py` puts it into the file of the year after `tools/import_dblp.py` has written it:
+each paper of the proceedings goes into its session, the talks of the programme that are not in the
+proceedings are added, and a note at the top of the file gives the counts. Papers of the proceedings that the
+programme does not name stay at the top of the file.

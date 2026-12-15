@@ -1,4 +1,4 @@
-# VLSI-SoC 2006
+# VLSI-SoC (IFIP VLSI) 2006
 # source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/2006soc) and https://dblp.org/db/conf/vlsi/ (conf/vlsi/2006socs)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
 # All papers of the proceedings, in the order of their first pages.

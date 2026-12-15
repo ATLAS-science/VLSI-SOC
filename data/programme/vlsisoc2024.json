@@ -1,0 +1,437 @@
+{
+ "year": 2024,
+ "source": "https://vlsisoc2024.nl/index.php/program/ and the programme booklet https://vlsisoc2024.nl/files/VLSI_SoC_2024_Program_Booklet.pdf (copies on https://web.archive.org/)",
+ "read": "2026-12-15",
+ "note": "The programme booklet names no session chairs, and no people for the two panels and the PhD Forum.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Long Live Computing Technology",
+     "authors": [
+      "Rajiv Joshi {Rajiv V. Joshi Dblpecxfjhg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "AI at the edge: Hype or Hope?",
+     "authors": [
+      "Henk Corporaal {Henk Corporaal Dblpfdxgdhf}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Secure Heterogeneous Integration and Advanced Packaging: New Attack Surfaces and Grand Challenges Ahead",
+     "authors": [
+      "Mark M. Tehranipoor {Mark Tehranipoor Dblptxmohammadtehranipoor}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Artificial intelligence: from fundamentals to Applications",
+     "authors": [
+      "Kaushik Roy {Kaushik Roy Dblprxkaushikroy}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Computers: from Intel 4004 to Neuro Chips",
+     "authors": [
+      "Henk Corporaal {Henk Corporaal Dblpfdxgdhf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "New Computing Paradigm For Large Language Models (LLMs)",
+     "authors": [
+      "Sumit Mandal"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "On-Chip Infrastructure For Mission Mode Monitoring Of Resilient Systems: Towards Silicon Lifecycle Management",
+     "authors": [
+      "Fabian Vargas {Fabian Luis Vargas Dblpacxeedc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regular Session 1: Security",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Novel Design Technique for Enhanced Security and New Applications of Ferroelectric-Based Non-Volatile SRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Capture the Pulse: Impact of FPGA Resource Utilization on EM Fault Injection Attacks Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuity in Security: Leveraging LLM for Translating Security Properties Across Hardware Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OSHDA: A Containerized CAD Tool for the Design and Analysis of Behavioral FSM Logic Locking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Session 1",
+   "chairs": [],
+   "items": []
+  },
+  {
+   "title": "Regular Session 2: Miscellaneous",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "APPAMM: Memory Management for IPsec Application on Heterogeneous SoCs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimum Depth Quantum Modular Addition Through Carry-Save Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NEATRouter: A New Method for 2D Global Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Embedded and Real-Time Anomalous Command Classification in Unmanned Ground Vehicle Operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low Power Network-on-Chip Architecture Design Technique",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industrial Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Advanced Heterogenous System Integration: Challenges and Cadence Solution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Approach to Perform an Automated Validation of Radar Emulation Platform Using Qualification Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Functional Safety EDA Framework for Accurate Diagnostic Coverage Estimation",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Advanced Heterogenous System Integration: Challenges and Cadence Solution",
+     "authors": [
+      "Fadoua Gacim",
+      "Tal Zigman",
+      "Franck Gerome"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Novel Approach to Perform an Automated Validation of Radar Emulation Platform Using Qualification Framework",
+     "authors": [
+      "Sooraj Ravindrakumar {Sooraj Ravindrakumar Dblpdfbxcjcb}",
+      "Ankita Gupta {Ankita Gupta Dblpbgaxddje}",
+      "Jayakrishna Guddeti {Jayakrishna Guddeti Dblpcaaxcdgb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "3D VNWFET-Based Standard Cell Library Design Flow: from Circuit and Physical Design to Logic Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A New Control Law for N-Path Mixer Switches Enhancing Harmonic Rejection",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "An Efficient Performance-Driven Analog IC Placement Optimizer Via Extremely Randomized Tree-Based Post-Layout Performance Regressors",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Commercial Evaluation of Zero-Skipping MAC Design for Bit Sparsity Exploitation in DL Inference",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Compensating the Load Effect in Quadrature All-Pass Filters",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Design Co-Processor Based on Partially Homomorphic Encryption Execution Using Open-Source Tool",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Exploiting Functional Approximation on Decision-Tree Based Multiple Classifier Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "FVDCLS: Functional Verification of RISCV Based Dual-Core Lockstep Feature Using Fault Injection Mechanism",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Heterogeneous Approximation of DNN HW Accelerators based on Channels Vulnerability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Regular Session 3: Simulation, Verification and Safety",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear Algebra Approach to Verification of Modular $(2^{n}-1)$ Multipliers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Behavioral Simulation of Relative Timed Asynchronous Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptable FWHW Formal Co-Verification of SoC RISC-V Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diagnostic Coverage Estimation for Automotive SoCs Based on Colored Stochastic Petri Nets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Regular Session 4: Design for AI",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Block-Scaled GeMMs on Vector Processors for DNN Training at the Edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Spintronics Device Based Bayesian Networks for Efficient Uncertainty Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High Throughput, Energy-Efficient Architecture for Variable Precision Computing in DRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GemIMC: A Configurable HW Architecture for Technology Agnostic IMC Based NN Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "High-Density Standard Cell Library for Sequential 3D Integrated Circuits",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Holistic Framework for Evaluating the Trustworthiness of Integrated Circuits",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Lightweight Active Fences for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "MCS-NTT: Multi-Chip System Design for NTT Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "MEAN: Mixture-of-Experts Based Neural Receiver",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "SystemVerilog-SystemC TestBench Architecture for VLSI Chip Design Verification",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Time-to-Digital Converter Based Self-Timed Ring Oscillator: An FPGA Implementation",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Enhanced Diagnosis of Failing Bits in Memory Built-in Self-Test",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Exploring the Role of the Portable Stimulus Standard in Enhancing Security Property Verification",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Resource Management of Automotive Engine Control Units",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Regular Session 5: Memories",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "In-Memory Mirroring: Cloning Without Reading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AFSRAM-CIM: Adder Free SRAM-Based Digital Computation-in-Memory for BNN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DynaCache: A Checkpoint Aware Reconfigurable Cache for Intermittently Powered Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Session 2: IoT-Enabled Electronics For Smart Agriculture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "IoT-Enabled Electronics For Smart Agriculture",
+     "authors": [
+      "Laavanya Rachakonda {Laavanya Rachakonda Dblpcdhxigdi}",
+      "Alakananda Mitra {Alakananda Mitra Dblpcihxahcg}",
+      "Saraju P. Mohanty {Saraju P. Mohanty Dblpjjxefgh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regular Session 6: Analog, Microfluidics, Aging",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low-Power Linear Phase Interpolation-Based Delay Line in 12nm FinFET Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Benchmarking Microfluidic Design Automation Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Transistor Aging Impact on the Behavior of RRAM Cells",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Session 3: Embedded Hardware Security: Primitives, Architectures, and Test",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Embedded Hardware Security: Primitives, Architectures, and Test",
+     "authors": [
+      "Farhad Merchant {Farhad Merchant Dblpbebxagej}",
+      "Saleh Mulhem {Saleh Mulhem Dblpcaixadhc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special Session 4: Security by Design",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Security by Design",
+     "authors": [
+      "Venkata Prasanth Yanambaka {Venkata P. Yanambaka Dblpbgbxcegf}",
+      "Robert Karam {Robert Karam Dblpbeexeehc}",
+      "Saraju P. Mohanty {Saraju P. Mohanty Dblpjjxefgh}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxeedc": "02/4432",
+  "Dblpbebxagej": "141/0649",
+  "Dblpbeexeehc": "144/4472",
+  "Dblpbgaxddje": "160/3394",
+  "Dblpbgbxcegf": "161/2465",
+  "Dblpcaaxcdgb": "200/2361",
+  "Dblpcaixadhc": "208/0372",
+  "Dblpcdhxigdi": "237/8638",
+  "Dblpcihxahcg": "287/0726",
+  "Dblpdfbxcjcb": "351/2921",
+  "Dblpecxfjhg": "42/5976",
+  "Dblpfdxgdhf": "53/6375",
+  "Dblpjjxefgh": "99/4567",
+  "Dblprxkaushikroy": "r/KaushikRoy",
+  "Dblptxmohammadtehranipoor": "t/MohammadTehranipoor"
+ }
+}

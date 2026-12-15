@@ -1,0 +1,40 @@
+{
+ "year": 2016,
+ "source": "http://ati.ttu.ee/vlsi-soc2016/index.php?page=38 (copy on https://web.archive.org/)",
+ "read": "2026-12-15",
+ "note": "Keynotes from the conference site. The programme page of the site is not archived, so sessions and chairs are not known.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Emerging Trends in Nano-Architectures",
+     "authors": [
+      "Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From FinFETs to Monolithic 3D Integration",
+     "authors": [
+      "Niraj K. Jha {Niraj K. Jha Dblpjxnirajkjha}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From reliability to SoC-level fault management",
+     "authors": [
+      "Artur Jutman {Artur Jutman Dblpbgxddeb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxddeb": "16/3341",
+  "Dblpdxgdemicheli": "d/GDeMicheli",
+  "Dblpjxnirajkjha": "j/NirajKJha"
+ }
+}

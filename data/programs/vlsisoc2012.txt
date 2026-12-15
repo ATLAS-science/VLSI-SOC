@@ -1,4 +1,4 @@
-# VLSI-SoC 2012
+# VLSI-SoC (IFIP VLSI) 2012
 # source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/2012soc) and https://dblp.org/db/conf/vlsi/ (conf/vlsi/2012socs)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
 # All papers of the proceedings, in the order of their first pages.
@@ -16,6 +16,9 @@
 # extended version in the Springer book, shown once: Simulation and Experimental Characterization of a Unified Memory Device with Two Floating-Gates
 # extended version in the Springer book, shown once: A Hexagonal Processor and Interconnect Topology for Many-Core Architecture with Dense On-Chip Networks
 # extended version in the Springer book, shown once: A Smart Memory Accelerated Computed Tomography Parallel Backprojection
+# programme: http://vlsisoc2012.soe.ucsc.edu/program (copy on https://web.archive.org/) (read 2026-12-15)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 5 talks only in the programme, 60 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Keynotes, the embedded tutorial and the panel organizer from the conference programme page. The session schedule was a separate file that is not archived; the special sessions (Memristive Computing, organizer Sung-Mo Kang; Open Source Tools and Methodologies for Research, organizer Jose Renau) list no talks there.
 Design of a neural stimulator system with closed-loop charge cancellation | Le Zheng {Le Zheng Dblpgfxdgdcye}; Sangho Shin {Sangho Shin Dblpiixejbd}; Sung-Mo Steve Kang {Sung-Mo Steve Kang Dblphaxjjbd}
 Force-Directed List Scheduling for Digital Microfluidic Biochips | Kenneth O'Neal {Kenneth O'Neal Dblpbcdxceae}; Daniel T. Grissom {Daniel T. Grissom Dblpicxbbdab}; Philip Brisk {Philip Brisk Dblpbcxchbb}
 Low noise front-end amplifier design for medical ultrasound imaging applications | Surya Sharma {Surya Sharma Dblpbcdxcchb}; Trond Ytterdal {Trond Ytterdal Dblpgaxcjg}
@@ -76,3 +79,11 @@ A complete over-current/short-circuit protection system for Low-Drop Out regulat
 Low power SoCs with resonant dynamic logic using inductors for energy recovery | Ignatius Bezzam {Ignatius Bezzam Dblpbcdxcdge}; Shoba Krishnan {Shoba Krishnan Dblpchxghhc}; Chakravarthy Mathiazhagan {Chakravarthy Mathiazhagan Dblpbcdxcdad}
 Efficient adaptive switch design for charge pumps in micro-scale energy harvesting | K. T. Hafeez {K. T. Hafeez Dblpbcdxcdif}; Ashudeb Dutta {Ashudeb Dutta Dblpeexbigj}; Shiv Govind Singh {Shiv Govind Singh Dblphbxhjgb}
 Welcome from the general chair | Matthew R. Guthaus {Matthew R. Guthaus Dblphaxbiac}
+@session Keynotes | 
+@keynote Design and Testing Strategies for Modular 3D-Multiprocessor Systems Using Die-level TSV Technology | Yusuf Leblebici {Yusuf Leblebici Dblplxyusufleblebici}
+@keynote A roadmap for DFM and Physical Design at the limits of IC scaling | Luigi Capodieci {Luigi Capodieci Dblpbjxggbf}
+@keynote High Performance Ray Tracing: Implications for System Architectures | Erik Brunvand {Erik Brunvand Dblpjfxchih}
+@session Embedded tutorial: Silicon Photonics Circuits and Architectures for Many-Core Systems | Ajay Joshi {Ajay Joshi Dblpcdxdcja}
+@talk Silicon Photonics Circuits and Architectures for ManyCore Systems | Ajay Joshi {Ajay Joshi Dblpcdxdcja}; Ron Ho {Ron Ho Dblpdfxcdid}; Matthew Farrens
+@session Panel | Sergio Bampi {Sergio Bampi Dblpiexfgjd}
+@panel Analog VLSI Design at the End of CMOS Scaling: What is ahead? | Sergio Bampi {Sergio Bampi Dblpiexfgjd}
