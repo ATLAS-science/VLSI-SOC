@@ -1,7 +1,7 @@
 # Settings of this atlas. The tools and the web page are the same in every conference atlas;
 # only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
 id: vlsisoc                    # short id, lower case; ids of papers start with it ("vlsisoc2025:004")
-short: VLSI-SoC
+short: VLSI-SoC (IFIP VLSI)
 name: "IFIP/IEEE International Conference on Very Large Scale Integration (IFIP VLSI until 1999)"
 edition_word: conference       # "workshop" or "symposium" or "conference"
 repo: https://github.com/ZeboZebo702/VLSI-SOC

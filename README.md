@@ -1,4 +1,4 @@
-# VLSI-SoC Authors Atlas
+# VLSI-SoC (IFIP VLSI) Authors Atlas
 
 **Open the atlas: https://zebozebo702.github.io/VLSI-SOC/**
 
