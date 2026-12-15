@@ -1,0 +1,20 @@
+# VLSI-SoC 2008
+# source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/2008socs)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
+# GAP: the proceedings of the conference itself are in no bibliographic database; the papers here are those of the Springer book of revised and extended papers of this year.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Physical Design Issues in 3-D Integrated Technologies | Vasilis F. Pavlidis {Vasilis F. Pavlidis Dblpedxdhbe}; Eby G. Friedman {Eby G. Friedman Dblpgfxbejh}
+Universal Methodology to Handle Differential Pairs during Pin Assignment | Tilo Meister {Tilo Meister Dblpfhxddf}; Jens Lienig {Jens Lienig Dblpfdxciga}; Gisbert Thomke {Gisbert Thomke Dblpcexihb}
+Analysis and Design of Charge Pumps for Telecommunication Applications | Vasilios Kalenteridis {Vasilios Kalenteridis Dblpggxfdbe}; Konstantinos Papathanasiou {Konstantinos Papathanasiou Dblpbdexbedb}; Stylianos Siskos {Stylianos Siskos Dblpihxfabc}
+Comparison of Two Autonomous AC-DC Converters for Piezoelectric Energy Scavenging Systems | Enrico Dallago {Enrico Dallago Dblpibxffea}; Daniele Miatton {Daniele Miatton Dblpaaxdbjb}; Giuseppe Venchi {Giuseppe Venchi Dblpcexdjjf}; Valeria Bottarel {Valeria Bottarel Dblpicxgfed}; Giovanni Frattini {Giovanni Frattini Dblpbgxgahd}; Giulio Ricotti {Giulio Ricotti Dblpdaxdbga}; Monica Schipani {Monica Schipani Dblpbaxbfae}
+Trapping Biological Species in a Lab-on-Chip Microsystem: Micro Inductor Optimization Design and SU8 Process | Christophe Escriba {Christophe Escriba Dblpcaxdbgg}; Remy Fulcrand {Remy Fulcrand Dblpbbfxjgeg}; Philippe Artillan {Philippe Artillan Dblpicxie}; David Jugieu {David Jugieu Dblpbdexbede}; Aurélien Bancaud {Aurélien Bancaud Dblpabxbcji}; Ali Boukabache {Ali Boukabache Dblpbbfxjfbe}; Anne Marie Gué {Anne Marie Gué Dblpjgxfiai}; Jean-Yves Fourniols {Jean-Yves Fourniols Dblpccxbabe}
+Fine-Grain Reconfigurable Logic Cells Based on Double-Gate MOSFETs | Ian O'Connor {Ian O'Connor Dblpaexbcji}; Ilham Hassoune {Ilham Hassoune Dblpfhxggif}; David Navarro {David Navarro Dblpgfxffeg}
+Timed Coloured Petri Nets for Performance Evaluation of DSP Applications: The 3GPP LTE Case Study | Laura Frigerio {Laura Frigerio Dblpcfxgefa}; Kellie Marks {Kellie Marks Dblphexbabbj}; Argy Krikelis {Argy Krikelis Dblpgjxech}
+Real-Time Biologically-Inspired Image Exposure Correction | Vassilios Vonikakis {Vassilios Vonikakis Dblpbhxfjbi}; Chryssanthi Iakovidou {Chryssanthi Iakovidou Dblpacxbacfj}; Ioannis Andreadis {Ioannis Andreadis Dblpccxgjcg}
+A Lifting-Based Discrete Wavelet Transform and Discrete Wavelet Packet Processor with Support for Higher Order Wavelet Filters | Andre Guntoro {Andre Guntoro Dblpjfxgdjd}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+On the Comparison of Different Number Systems in the Implementation of Complex FIR Filters | Gian Carlo Cardarilli {Gian Carlo Cardarilli Dblpfixhef}; Alberto Nannarelli {Alberto Nannarelli Dblpdexbfhb}; Marco Re {Marco Re Dblpfjxgiaa}
+Time Efficient Dual-Field Unit for Cryptography-Related Processing | Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}; Nicola Mazzocca {Nicola Mazzocca Dblpcexcjbg}
+A Temperature-Aware Placement and Routing Algorithm Targeting 3D FPGAs | Kostas Siozios {Kostas Siozios Dblpsxksiozios}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+A Reconfigurable Network-on-Chip Architecture for Optimal Multi-Processor SoC Communication | Vincenzo Rana {Vincenzo Rana Dblpjfxegec}; David Atienza {David Atienza Dblpaxdavidatienza}; Marco D. Santambrogio {Marco D. Santambrogio Dblpjexfeig}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Fast Instruction Memory Hierarchy Power Exploration for Embedded Systems | Nikolas Kroupis {Nikolas Kroupis Dblpjaxbei}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+Timing Error Detection and Correction by Time Dilation | Andreas Floros {Andreas Floros Dblpcdxcfiayd}; Yiorgos Tsiatouhas {Yiorgos Tsiatouhas Dblptxyiorgostsiatouhas}; Xrysovalantis Kavousianos {Xrysovalantis Kavousianos Dblpiixghgc}

@@ -1,0 +1,51 @@
+# VLSI-SoC 1997
+# source: Crossref (https://api.crossref.org/), read 2026-12-15: 45 papers that dblp does not list
+#   A person is joined to a dblp person when exactly one VLSI-SoC author of the years around it, or
+#   exactly one dblp person, has a fitting name; the others are written by name only.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Low-Power H.263 Video CoDec Core Dedicated to Mobile Computing | Morgan Hirosuke Miki {Morgan Hirosuke Miki Dblphgxchcj}; Gen Fujita {Gen Fujita Dblpfgxfabb}; Takeshi Kobayashi {Takeshi Kobayashi Dblpgfxccf}; Takao Onoye {Takao Onoye Dblpdjxfjef}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}
+A VLSI architecture for real-time edge linking | Amjad Hajjar {Amjad Hajjar Dblpdbxccfb}; Tom Chen {Tom Chen Dblphexbaia}
+VLSI Implementation of Contour Extraction from Real Time Image Sequences | Elmar Melcher {Elmar U. K. Melcher Dblpgaxghdc}; Lírida Naviner {Lírida Naviner Dblpigxifdb}; João Marques Carvalho; Jean François Naviner {Jean François Naviner Dblpfgxejd}; Ricardo A. S. Moreira; Yuri Mello Villar; Marcos Morais {Marcos Morais Dblpdifxddca}
+An architecture for a 12 bits, low power integrated CMOS pressure sensor with thermal compensation | Fernando Chavez; Alfredo Olmos {Alfredo Olmos Dblpgdxbacd}; Ricardo R. B. Nogueira; Edgar Charry {Edgar Charry Dblpbdgxaaab}; Carlos Azeredo Leme {Carlos Azeredo Leme Dblpcaxbebi}
+On-line testing of analog circuits by adaptive filters | Marcelo Negreiros {Marcelo Negreiros Dblpecxcia}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+A Multi-Mode Signature Analyzer for Analog and Mixed Circuits | M. Renovell {M. Renovell Dblpaixgjae}; M. Lubaszewski {Marcelo Lubaszewski Dblpccxgia}; S. Mir; F. Azais {F. Azais Dblpejxchef}; Y. Bertrand {Yves Bertrand Dblpccxefca}
+An All-Digital Single-Chip Symbol Synchronizer and Channel Decoder for DVB | M. Vaupel; U. Lambrette; H. Dawid; O. Joeressen; S. Bitterlich; H. Meyr; F. Frieling; K. Müller
+An ATM Switching Element with programmable capacity | Luigi Licciardi {Luigi Licciardi Dblpchxjebf}; Mauro Peretti; Luciano Pilati; Maura Turolla {Maura Turolla Dblpijxeagh}
+Reconfigurable CPU Cache Memory Design: Fault Tolerance and Performance Evaluation | Haridimos T. Vergos {Haridimos T. Vergos Dblpeaxbfdb}; Dimitris Nikolos {Dimitris Nikolos Dblpaexddcb}; Petros Mitsiadis; Chrisovalantis Kavousianos
+A Low-Voltage Operational Transconductance Amplifier and Its Application to a Bandpass Gm-C Filter | Changsik Yoo {Changsik Yoo Dblpfgxbjc}; Wonchan Kim {Wonchan Kim Dblpbixcchd}
+A Programmable Second Generation SI Integrator for Low-Voltage Applications | Fathi A. F. Farag; Renato Faustino; Sidnei Noceti Filho {Sidnei Noceti Filho Dblpahxdhdi}; Carlos Galup-Montoro {Carlos Galup-Montoro Dblpccxgeii}; Marcio C. Schneider {M. Schneider Dblpgjxfjeg}
+Low-voltage current-mode analogue continuous-time filters | Federico Gálvez-Durand {Federico Gálvez-Durand Dblpjjxfjbh}
+A set of device generators for analogue and mixed-signal layout synthesis | J.-F. Naviner; P. Loumeau; O. Oliaei; H. Petit; L. A. B. Naviner; E. Melcher {Elmar U. K. Melcher Dblpgaxghdc}
+E-TSPC: Extended True Single-Phase-Clock CMOS circuit technique | J. Navarro S.; W. A. M. Noije
+Noise and power programmability in semi-custom I/O buffers | Luigi Carro {Luigi Carro Dblpcfxfcbe}; Pedro Benoni Santos Gonçalves; Gustavo Kaiser; Altamiro Amadeu Suzim
+Charge Pump DPLL to Operate at High Frequencies | L. Mesquita; T. C. Pimenta {T. C. Pimenta Dblpeixfeed}
+A 3.3 Gb/s Sample Circuit with GaAs MESFET Technology and SCFL Gates | Walter Marco; Wilhelmus Noije; Jacobus W. Swart {Jacobus W. Swart Dblpajxcbja}
+An Embedded Accelerator for Real World Computing | R. W. Hartenstein; J. Becker {Jürgen Becker Dblpbxjurgenbecker}; M. Herz; U. Nageldinger
+Design of a Low Power 108-bit Conditional Sum Adder Using Energy Economized Pass-transistor Logic (EEPL) | Minkyu Song {Minkyu Song Dblpehxbbgj}
+A novel globally asynchronous locally synchronous sliding window DFT implementation | David S. Bormann; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
+Unfolded Redundant CORDIC VLSI Architectures With Reduced Area and Power Consumption | Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}; Steffen Dolling {Steffen Dolling Dblpfaxbjeb}
+Multi-View Design of Asynchronous Micropipeline Systems using Rainbow | H. Barringer; D. Fellows; G. Gough; P. Jinks; A. Williams
+High Level Synthesis of Protocols Described by a Formal Description Technique | L. Pirmez; A. Pedroza; A. Mesquita
+Matisse: a concurrent and object-oriented system specification language | Julio Leao Silva {Julio Leao Silva Dblpfexcdig}; Chantal Ykman-Couvreur {Chantal Ykman-Couvreur Dblpfhxfjij}; Gjalt Jong
+Library Free Technology Mapping | A. I. Reis; R. Reis {Ricardo Reis Dblprxradaluzreis}; D. Auvergne {Daniel Auvergne Dblpgaxgggd}; M. Robert {Michel Robert Dblpcdxgcaj}
+An implicit formulation for exact BDD minimization of incompletely specified functions | Arlindo L. Oliveira {Arlindo L. Oliveira Dblpoxarlindololiveira}; Luca P. Carloni {Luca P. Carloni Dblpgixcgee}; Tiziano Villa {Tiziano Villa Dblpfcxfebd}; Alberto Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Sequential Logic Optimization with Implicit Retiming and Resynthesis | S. Bommu; M. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}; N. O’Neill; P. Kalla {Priyank Kalla Dblpcaxehfj}
+Boolean Mapping based on Testing Techniques | Ricardo Ferreira; Anne-Marie Trullemans {Anne-Marie Trullemans Dblpfbxhcb}; Ricardo Jacobi {Ricardo Jacobi Dblpdfdxeggb}
+Testability Analysis of Circuits using Data-Dependent Power Management | José C. Monteiro {José Monteiro Dblpmxjosecmonteiro}; João P. Marques Silva {João M. S. Silva Dblpgexeegb}
+Data Sequencing for Minimum-transition Transmission | Rajeev Murgai {Rajeev Murgai Dblpcfxdcda}; Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}; Sriram C. Krishnan {Sriram C. Krishnan Dblpjcxcj}
+Spurious Transitions in Adder Circuits : Analytical Modelling and Simulations | Selim J. Abou-Samra {Selim J. Abou-Samra Dblpdfexbgej}; Alain Guyot {Alain Guyot Dblpjgxejai}; Bernard Laurent {Bernard Laurent Dblpcaxcdeh}
+Power Reduction Through Clock Gating by Symbolic Manipulation | Frans Theeuwen {Frans Theeuwen Dblpjexbeac}; Eric Seelen
+A Timing-Driven Floorplanning Algorithm with the Elmore Delay Model for Building Block Layout | Tetsushi Koide {Tetsushi Koide Dblpjaxdbcf}; Shin’ichi Wakabayashi
+An Efficient Layout Style for Three-Metal CMOS Macro-Cells | F. Moraes {Fernando Gehm Moraes Dblpmxfernandogehmmoraes}; R. Reis {Ricardo Reis Dblprxradaluzreis}; F. Lima {Fernanda Lima Kastensmidt Dblplxfgdlimakastensmidt}
+Coupled Circuit-Interconnect Modeling and Simulation | Luís Miguel Silveira {L. Miguel Silveira Dblpsxluismiguelsilveira}; Mattan Kamon {Mattan Kamon Dblpiexfdfe}
+Accurate static timing analysis for deep submicronic CMOS circuits | Karim Dioury {Karim Dioury Dblpdcexfccg}; Alain Greiner {Alain Greiner Dblpggxedej}; Marie-Minerve Rosset-Louërat
+A Time Driven Adder Generator Architecture | M. Aberbour; A. Houelle; H. Mehrez; N. Vaucher; A. Guyot {Alain Guyot Dblpjgxejai}
+User Guided High Level Synthesis | Ivan Augé {Ivan Augé Dblpbaxggdc}; Rajesh K. Bawa; Pierre Guerrier {Pierre Guerrier Dblpicxfaib}; Alain Greiner {Alain Greiner Dblpggxedej}; Ludovic Jacomme {Ludovic Jacomme Dblpgdxcbde}; Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}
+Empirical Interconnect Crosstalk Characterization for High Level Synthesis | Antenor A. Carvalho; Fadi J. Kurdahi {Fadi J. Kurdahi Dblpbjxfbbf}
+Methods and tools for high and system level synthesis | A. Prihozhy
+A New Frequency-domain Analog Test Generation Tool | Érika Fernandes Cota {Érika F. Cota Dblpcxerikafcota}; Marcelo Lubaszewski {Marcelo Lubaszewski Dblpccxgia}; Elias José Domênico
+Boundary-Scan Testing for Mixed — Signal MCMs | H. G. Kerkhoff {Hans G. Kerkhoff Dblpbjxgfbf}; G. Boom; H. Speek
+Stress Testing: A Low Cost Alternative for Burn-in | Rabindra Roy {Rabindra Roy Dblpcfexejbb}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}; Abhijit Chatterjee {Abhijit Chatterjee Dblpdbxjci}
+Non-Monte Carlo Simulation and Sensitivity of Linear(ized) Analog Circuits under Parameter Variations | C.-J. Richard Shi; Michael W. Tian {Michael W. Tian Dblphixcigg}
+Top-Down Design Methodology & Technology for Microsystems | Jordi Carrabina {Jordi Carrabina Dblpcxjordicarrabina}; Joaquin Saiz {Joaquin Saiz Dblpafxfeaj}; David Marin {David Marin Dblpcghxbjcd}; Xavier Marin {Xavier Marin Dblpbhaxejie}; Angel Merlos {Angel Merlos Dblpbhaxejih}; Joan Bausells

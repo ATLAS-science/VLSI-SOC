@@ -1,0 +1,68 @@
+# VLSI-SoC 2009
+# source: https://dblp.org/db/conf/vlsi/ (conf/vlsi/2009soc)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-15)
+# source: Crossref (https://api.crossref.org/), read 2026-12-15: 49 papers that dblp does not list
+#   A person is joined to a dblp person when exactly one VLSI-SoC author of the years around it, or
+#   exactly one dblp person, has a fitting name; the others are written by name only.
+# All papers of the proceedings, in the order of their first pages.
+# The Springer book of revised and extended papers of this year: a paper of it is left out when it is the same work as a paper of the proceedings (at least half of its authors, or nearly the same title).
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# extended version in the Springer book, shown once: A Multistep Extrapolated S-Parameter Model for Arbitrary On-Chip Interconnect Structures
+# extended version in the Springer book, shown once: Challenges and Emerging Technologies for System Integration beyond the End of the Roadmap of Nano-CMOS
+# extended version in the Springer book, shown once: Thermal Modeling and Management of Liquid-Cooled 3D Stacked Architectures
+# extended version in the Springer book, shown once: Enhancing Electromagnetic Attacks Using Spectral Coherence Based Cartography
+# extended version in the Springer book, shown once: Techniques for Architecture Design for Binary Arithmetic Decoder Engines Based on Bitstream Flow Analysis
+# extended version in the Springer book, shown once: Performance and Energy Evaluation of Memory Organizations in NoC-Based MPSoCs under Latency and Task Migration
+# extended version in the Springer book, shown once: Power Macro-Modeling Using an Iterative LS-SVM Method
+# extended version in the Springer book, shown once: Crosstalk Fault Tolerant NoC: Design and Evaluation
+# extended version in the Springer book, shown once: Emerging Technologies and Nanoscale Computing Fabrics
+# extended version in the Springer book, shown once: From Assertion-Based Verification to Assertion-Based Synthesis
+Flexibilty/cost trade-off in wireless baseband processing | Norbert Wehn {Norbert Wehn Dblpeixgjia}
+Agile wireless systems: Design trends, technologies, and challenges | P. A. Subrahmanyam
+Emerging technologies and nanoscale computing fabrics | Ian O'Connor {Ian O'Connor Dblpaexbcji}
+Challenges and emerging technologies for system integration beyound the end of the roadmap of nano-CMOS | Sergio Bampi {Sergio Bampi Dblpiexfgjd}
+A new method for significance map decoding acceleration in the CABAD regular hardware engine | Dieison Antonello Depra {Dieison Antonello Depra Dblpfhxdef}; Sergio Bampi {Sergio Bampi Dblpiexfgjd}
+Enhancing electromagnetic attacks using spectral coherence based cartography | Amine Dehbaoui {Amine Dehbaoui Dblpfexibii}; Victor Lomne {Victor Lomne Dblpfcxcbbd}; Philippe Maurine {Philippe Maurine Dblpdcxcieg}; Lionel Torres {Lionel Torres Dblpgexgjge}; Michel Robert {Michel Robert Dblpcdxgcaj}
+Power macro-modelling using an iterative LS-SVM method | Antonio Gusmao {Antonio Gusmao Dblpbaxbbai}; L. Miguel Silveira {L. Miguel Silveira Dblpsxluismiguelsilveira}; Jose Monteiro {José Monteiro Dblpmxjosecmonteiro}
+Electromigration failure development in modern dual-damascene interconnects | Roberto Lacerda de Orio {Roberto Lacerda de Orio Dblpbjxifgh}; Hajdin Ceric {Hajdin Ceric Dblphfxhadj}; Johann Cervenka {Johann Cervenka Dblpeaxgijf}; Siegfried Selberherr {Siegfried Selberherr Dblpaaxgahg}
+Complexity reduction for analog circuit performance models using random forests | Tsau-Shuan Wu {Tsau-Shuan Wu Dblpjdxhdcb}; Cengiz Alkan; Tom W. Chen {Tom Chen Dblphexbaia}
+Modeling and dynamic management of 3D multicore systems with liquid cooling | Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}; Jose L. Ayala {José Luis Ayala Dblpaxjoseluisayala}; David Atienza {David Atienza Dblpaxdavidatienza}; Tajana Simunic Rosing {Tajana Rosing Dblpsxtajanasimunic}
+VIPRO-MP: A Virtual Prototype for Multiprocessor Architectures based on the SimpleScalar | Maxiwell Salvador Garcia; Marcelo Schuck; Marcio Seiji Oyamada {Marcio Seiji Oyamada Dblpahxffj}
+Adaptive reduced bit-width Instruction Set Architecture (adapt-rISA) | Sandro Neves Soares {Sandro Neves Soares Dblphaxcdf}; Ashok Halambi; Aviral Shrivastava {Aviral Shrivastava Dblphexbggj}; Flavio Rech Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}; Nikil Dutt {Nikil D. Dutt Dblpdxnikilddutt}
+Power-aware branch target prediction using a new BTB architecture | Hadi Sadeghi; Hamid Sarbazi-Azad {Hamid Sarbazi-Azad Dblpdgxbdj}; Hamid R. Zarandi {Hamid R. Zarandi Dblpfexchhe}
+FSM-controlled architectures for linear invasion | Farhadur Arifin {Farhadur Arifin Dblpbcbxifji}; Richard Membarth {Richard Membarth Dblpeexhbic}; Abdulazim Amouri {Abdulazim Amouri Dblpabxibcc}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jurgen Teich {Jurgen Teich Dblptxjurgenteich}
+Fast thermal-aware floorplanning using white-space optimization | Sheldon Logan {Sheldon Logan Dblpbixjgbc}; Matthew R. Guthaus {Matthew R. Guthaus Dblphaxbiac}
+Investigating runtime task mapping for NoC-based multiprocessor SoCs | Ewerson Carvalho {Ewerson Carvalho Dblpefxebij}; Ney Calazans {Ney Laert Vilar Calazans Dblpcxneylvcalazans}; Fernando Moraes {Fernando Gehm Moraes Dblpmxfernandogehmmoraes}
+Structural heuristics for SAT-based ATPG | Daniel Tille {Daniel Tille Dblpgexfchj}; Stephan Eggersgluss; Hoang M. Le {Hoang M. Le Dblpbaxbgdeyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+SyntHorus: Highly efficient automatic synthesis from PSL to HDL | Yann Oddos {Yann Oddos Dblpbjxhfj}; Katell Morin-Allory {Katell Morin-Allory Dblpgcxdgfj}; Dominique Borrione {Dominique Borrione Dblpajxggie}
+On-chip timing slack monitoring | B. Rebaud; M. Belleville {M. Belleville Dblpifxfhbe}; E. Beigne {Edith Beigné Dblpjfxgjbb}; M. Robert {Michel Robert Dblpcdxgcaj}; P. Maurine {Philippe Maurine Dblpdcxcieg}; N. Azemard {Nadine Azémard Dblpaxnadineazemard}
+Energy efficiency of SISO algorithms for turbo-decoding message-passing LDPC decoders | Erick Amador; Vincent Rezard {Vincent Rezard Dblpahxhefa}; Renaud Pacalet {Renaud Pacalet Dblpcixhei}
+Clocked and asynchronous FIFO characterization and comparison | HoSuk Han {HoSuk Han Dblpjjxgeeg}; Kenneth S. Stevens {Kenneth S. Stevens Dblpeixffce}
+Multi-path routing in time-division-multiplexed networks on chip | Radu Stefan {Radu Stefan Dblpcgxegbh}; Kees Goossens {Kees Goossens Dblpgxkeesgoossens}
+Crosstalk fault tolerant NoC - Design and evaluation | Alzemiro H. Lucas; Fernando G. Moraes {Fernando Gehm Moraes Dblpmxfernandogehmmoraes}
+A multistep extrapolated S-parameter model for arbitrary on-chip interconnect structures | Petru B. Bacinschi {Petru Bogdan Bacinschi Dblpegxgddd}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Performance and energy evaluation of memory hierarchies in NoC-based MPSoCs under latency | Gustavo Girao {Gustavo Girao Dblpbdxdffe}; Daniel Barcelos {Daniel Barcelos Dblpidxfjcc}; Flavio Rech Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}
+Managing QoS flows at task level in NoC-based MPSoCs | Everton Carara {Everton Carara Dblpjcxgacg}; Ney Calazans {Ney Laert Vilar Calazans Dblpcxneylvcalazans}; Fernando Moraes {Fernando Gehm Moraes Dblpmxfernandogehmmoraes}
+Optimal multi-processor SoC thermal simulation via adaptive differential equation solvers | Francesco Zanini {Francesco Zanini Dblpeixhbcj}; David Atienza {David Atienza Dblpaxdavidatienza}; Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Support vector machine coverage driven verification for communication cores | Edgar Romero; Raul Acosta {Raul Acosta Dblpdcbxjccg}; Marius Strum {Marius Strum Dblpjjxfhdc}; Wang Jiang Chau {Jiang Chau Wang Dblpjbxdfii}
+Observability-based coverage-directed path search using PBO for automatic test vector generation | Jose C. Costa {Jose C. Costa Dblpacxfdbj}; Jose C. Monteiro {José Monteiro Dblpmxjosecmonteiro}
+GenerateRCS: A high-level design tool for generating reconfigurable computing systems | Diana Göhringer {Diana Göhringer Dblpbdxciee}; Jan Luhmann {Jan Luhmann Dblpcidxjdeg}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}
+Highly efficient reconfigurable routers in Networks-on-Chip | Debora Matos {Debora Matos Dblphaxfadd}; Caroline Concatto {Caroline Concatto Dblphbxgeab}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Fernanda Kastensmidt {Fernanda Lima Kastensmidt Dblplxfgdlimakastensmidt}; Marcio Kreutz {Márcio Eduardo Kreutz Dblpjexcaaj}; Altamiro Susin {Altamiro Amadeu Susin Dblpaaxefcj}
+Proposal of instruction level modeling for Dynamically Reconfigurable Processor using SystemC | Junji Kitamichi {Junji Kitamichi Dblpcfxbgai}
+Harmonic distortion induced by the λ-effect in MOSFET current mirrors | Peterson R. Agostinho {Peterson R. Agostinho Dblpjbxgbid}; Jader A. De Lima {Jader A. De Lima Dblpeexbbgi}
+A study on WK-recursive topology using gpNoCsim++ simulator and comparison to Other topologies | Mohammad Ali Jabraeil Jamali {Mohammad Ali Jabraeil Jamali Dblpggxgeac}; Hadi Bahrbegi {Hadi Bahrbegi Dblphexjdfe}; Amir Azimi Alasti Ahrabi {Amir Azimi Alasti Ahrabi Dblpjdxjdfb}; Mehdi Bahrbegi
+Scaling of advanced floating body Z-RAM storage cells: A modeling approach | Viktor Sverdlov {Viktor Sverdlov Dblpjaxgibj}; Siegfried Selberherr {Siegfried Selberherr Dblpaaxgahg}
+Cost-effective multiresolution motion estimation algorithm for rate distortion optimized high definition video encoder | Hai Bing Yin {Hai Bing Yin Dblpdaxdhdc}; Xiu Min Wang; Zhe Lei Xia; Hong Gang Qi
+A Multi-objective Adaptive Immune Algorithm for NoC mapping | M. Johanna Sepulveda; Marius Strum {Marius Strum Dblpjjxfhdc}; Wang J. Chau {Wang J. Chau Dblpeaexgdha}
+Hierarchical analog layout migration with pcells | Joao Serras {Joao Serras Dblpddjxhecb}; L. Miguel Silveira {L. Miguel Silveira Dblpsxluismiguelsilveira}
+A parallel-segmented architecture for low power Content-Addressable Memory | Ka Fai Ng {Ka Fai Ng Dblpcgaxhdfi}; Kenneth W. Hsu {Kenneth W. Hsu Dblpfdxegg}
+IVM: An interoperable verification methodology for iterative and incremental digital system design | Bruno Prado; Edna Barros {Edna Barros Dblpeixgade}; Luciano Silva; Adelmario Cabrai; Romulo Bruno; Gabriela demente
+Macro-modeling of analog blocks for SystemC-AMS simulation: A chemical sensor case-study | Fabio Cenni {Fabio Cenni Dblpfexiheh}; Emmanuel Simeu {Emmanuel Simeu Dblpdgxdadf}; Salvador Mir {Salvador Mir Dblphixgbgi}
+BIST for strongly-indicating asynchronous circuits | Deepali Koppad {Deepali Koppad Dblpdixcfbj}; Aris Efthymiou
+Introduction of a zonal search strategy for SVC inter-layer prediction module | Ronaldo Husemann {Ronaldo Husemann Dblpccxegfe}; Valter Roesler {Valter Roesler Dblpaexdei}; Altamiro Amadeu Susin {Altamiro Amadeu Susin Dblpaaxefcj}
+BrownPepper: A SystemC-based simulator for performance evaluation of Networks-on-Chip | Jaison Valmor Bruch {Jaison Valmor Bruch Dblpcbaxdhia}; Magnos Roberto Pizzoni; Cesar Albenes Zeferino {Cesar Albenes Zeferino Dblpcdxbddf}
+Architectural exploration of Forward 4×4 Hadamard Transform applied to H.264/AVC video compression standard | Andre M. C. Silva; Joao S. Altermann {Joao S. Altermann Dblpedxiheh}; Sergio J. M. de Almeida {Sergio J. M. de Almeida Dblpabxbaaej}; Eduardo A. C. da Costa {Eduardo A. C. da Costa Dblpdjxefb}
+Design approach for a Low Power video decoder | Elmar U. K. Melcher {Elmar U. K. Melcher Dblpgaxghdc}; Henrique N. Cunha; Maria L. Nascimento; Fabricio G. L. Melo; Matheus B. E. Rodrigues
+A dynamic reconfiguration approach for accelerating highly defective processors | Monica Magalhaes Pereira {Monica Magalhaes Pereira Dblpjexeiib}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+Tradeoff of FPGA design of floating-point transcendental functions | Daniel M. Munoz {Daniel M. Munoz Dblpdfxcfci}; Diego F. Sanchez {Diego F. Sanchez Dblpffxhffd}; Carlos H. Llanos {Carlos H. Llanos Dblpbjxfjeb}; Mauricio Ayala-Rincon {Mauricio Ayala-Rincon Dblpfgxfdi}
+Efficient hardware design for the upsampling in the H.264/SVC scalable video coding extension | Thaisa Leal da Silva {Thaisa Leal da Silva Dblpibxebbf}; Altamiro Amadeu Susin {Altamiro Amadeu Susin Dblpaaxefcj}; Sergio Bampi {Sergio Bampi Dblpiexfgjd}; Fabiane Konrad Rediess; Luciano Volcan Agostini {Luciano Volcan Agostini Dblpiaxfcbg}
