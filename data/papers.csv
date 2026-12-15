@@ -85,6 +85,31 @@ edition,year,kind,title,people,session,programme
 7,1993,paper,Circuit simulation for large interconnected IC networks,Shen Lin; Ernest S. Kuh,,vlsisoc1993.txt
 7,1993,paper,Bondgraph execution as a new algorithm for circuit simulation,Markus Müller,,vlsisoc1993.txt
 7,1993,paper,Adaptive checkpoint intervals in an optimistically synchronised parallel digital system simulator,Avinash C. Palaniswamy; Philip A. Wilsey,,vlsisoc1993.txt
+8,1995,paper,Silicon single-electron transistors on a SIMOX substrate,Katsumi Murase; Yasuo Takahashi; Akira Fujiwara; M. Nagase; M. Tabe,,vlsisoc1995.txt
+8,1995,paper,Test pattern embedding in sequential circuits through cellular automata,Franco Fummi; Donatella Sciuto; Micaela Serra,,vlsisoc1995.txt
+8,1995,paper,Efficiency comparison of signature monitoring schemes for FSMs,Raphaël Rochet; Régis Leveugle; Gabriele Saucier,,vlsisoc1995.txt
+8,1995,paper,A state encoding for self-checking finite state machines,Cristiana Bolchini; R. Montandon; Fabio Salice; Donatella Sciuto,,vlsisoc1995.txt
+8,1995,paper,Algebraic error detection: a new approach to concurrent error detection in arithmetic circuits,R. A. Evans,,vlsisoc1995.txt
+8,1995,paper,Fast generalized arithmetic and adding transforms,Bogdan J. Falkowski; Chip-Hong Chang,,vlsisoc1995.txt
+8,1995,paper,An evolution-based technique for local microcode compaction,Imtiaz Ahmad; Muhammad K. Dhodhi; Kassem Saleh,,vlsisoc1995.txt
+8,1995,paper,Optimum simultaneous placement and binding for bit-slice architectures,Michael Münch; Norbert Wehn; Manfred Glesner,,vlsisoc1995.txt
+8,1995,paper,Critical view on the current sensor application for self-timing in VLSI systems,Victor Varshavsky; Vyacheslav Marakhovsky; Rafail Lashevsky,,vlsisoc1995.txt
+8,1995,paper,Design and verification of a self-timed RAM,Lars Skovby Nielsen; Jørgen Staunstrup,,vlsisoc1995.txt
+8,1995,paper,A profile driven approach for low power synthesis,Srinivas Katkoori; Nand Kumar; Leo Rader; Ranga Vemuri,,vlsisoc1995.txt
+8,1995,paper,"Low power and very low EMI, high efficiency, high frequency crystal oscillator",Rafael Fried; Reuven Holzer,,vlsisoc1995.txt
+8,1995,paper,A mathematically sound approach to the correct design of hardware,Massimo Bombana; Roger B. Hughes; Gerry Musgrave,,vlsisoc1995.txt
+8,1995,paper,"C++ base classes for specification, simulation and partitioning of a hardware/software system",Christoph Weiler; Udo Kebschull; Wolfgang Rosenstiel,,vlsisoc1995.txt
+8,1995,paper,Fast prototyping for telecom components using a synthesizeable VHDL flexible library,E. Domenis; Enrica Filippi; L. Licciardi; Maurizio Paolini; Maura Turolla; D. Rouquier,,vlsisoc1995.txt
+8,1995,paper,An efficient design environment and algorithms for transport processing FPGA,Akihiro Tsutsui; Toshiaki Miyazaki,,vlsisoc1995.txt
+8,1995,paper,Finding best cones from random clusters for FPGA package partitioning,Daniel R. Brasen; J. P. Hiol; Gabriele Saucier,,vlsisoc1995.txt
+8,1995,paper,On variable ordering and decomposition type choice in OKFDDs,Rolf Drechsler; Bernd Becker; Andrea Jahnke,,vlsisoc1995.txt
+8,1995,paper,Implementation of a recursive real time edge detector using retiming techniques,Lionel Torres; Michel Robert; El-Bay Bourennane; Michel Paindavoine,,vlsisoc1995.txt
+8,1995,paper,Graceful capacity degradation for ultra-large hierarchical memory structures,C. Morganti; T. Chen,,vlsisoc1995.txt
+8,1995,paper,Cellular automata-based collision-free robot path planning,Panagiotis Tzionas; Philippos Tsalides; Adonios Thanailakis,,vlsisoc1995.txt
+8,1995,paper,A systematic generation of fault tolerant systolic arrays based on multiplicated multiple modular redundancy,M. Kaneko; H. Miyauchi,,vlsisoc1995.txt
+8,1995,paper,Wire routing by Lagrangian method,Masahiro Nagamatu; Shakeel Ismail; R. Shinji; Torao Yanaru,,vlsisoc1995.txt
+8,1995,paper,A Full Over-the-Cell routing model,Marcelo O. Johann; Ricardo Augusto da Luz Reis,,vlsisoc1995.txt
+8,1995,paper,Routing space estimation and safe assignment for macro cell placement,Jin-Tai Yan,,vlsisoc1995.txt
 9,1997,paper,A Low-Power H.263 Video CoDec Core Dedicated to Mobile Computing,Morgan Hirosuke Miki; Gen Fujita; Takeshi Kobayashi; Takao Onoye; Isao Shirakawa,,vlsisoc1997.txt
 9,1997,paper,A VLSI architecture for real-time edge linking,Amjad Hajjar; Tom Chen,,vlsisoc1997.txt
 9,1997,paper,VLSI Implementation of Contour Extraction from Real Time Image Sequences,Elmar U. K. Melcher; Lírida Naviner; João Marques Carvalho; Jean François Naviner; Ricardo A. S. Moreira; Yuri Mello Villar; Marcos Morais,,vlsisoc1997.txt
@@ -246,7 +271,7 @@ edition,year,kind,title,people,session,programme
 12,2003,paper,Validation of asynchronous circuit specifications using IF/CADP,Dominique Borrione; Menouer Boubekeur; Laurent Mounier; Marc Renaudin; Antoine Siriani,,vlsisoc2003.txt
 12,2003,paper,A Rule-Based Software Testing Method for VHDL Models,Anneliese Amschler Andrews; Andrew O'Fallon; Tom Chen,,vlsisoc2003.txt
 12,2003,paper,Logic Gates as Repeaters (LGR) for Timing Optimization of SoC Interconnects,Arkadiy Morgenshtein; Michael Moreinis; Israel A. Wagner; Avinoam Kolodny,,vlsisoc2003.txt
-12,2003,paper,Designing Low Power Direct Digital Frequency Synthesizers,Marios Kesoulis; Dimitrios Soudris; Christos S. Koukourlis; Antonios Thanailakis,,vlsisoc2003.txt
+12,2003,paper,Designing Low Power Direct Digital Frequency Synthesizers,Marios Kesoulis; Dimitrios Soudris; Christos S. Koukourlis; Adonios Thanailakis,,vlsisoc2003.txt
 12,2003,paper,The Chip is Ready. Am I done? On-chip Verification using Assertion Processors,José Augusto Miranda Nacif; Flávio Miana de Paula; Harry Foster; Claudionor José Nunes Coelho Jr.; Antônio Otávio Fernandes,,vlsisoc2003.txt
 12,2003,paper,Speeding up Online Placement for XILINX FPGAs by Reducing Configuration Overhead,Ali Ahmadinia; Jurgen Teich,,vlsisoc2003.txt
 12,2003,paper,Signal Scheduling Driven Circuit Partitioning for Multiple FPGAs with Time-multiplexed Interconnection,Young-Su Kwon; Woo-Seung Yang; Chong-Min Kyung,,vlsisoc2003.txt
@@ -360,7 +385,7 @@ edition,year,kind,title,people,session,programme
 14,2006,paper,A low power high performance CMOS voltage-mode quaternary full adder,Ricardo C. Goncalves da Silva; Henri Boudinov; Luigi Carro,,vlsisoc2006.txt
 14,2006,paper,A Power- and Area-Efficient SRAM Core Architecture for Super-Parallel Video Processing,Junichi Miyakoshi; Yuichiro Murachi; Masaki Hamamoto; Takahiro Iinuma; Tomokazu Ishihara; Hiroshi Kawaguchi; Masahiko Yoshimoto; Tetsuro Matsuno,,vlsisoc2006.txt
 14,2006,paper,Evaluation of Variable Grain Logic Cell Architecture for Reconfigurable Device,Motoki Amagasaki; Takurou Shimokawa; Kazunori Matsuyama; Ryoichi Yamaguchi; Hideaki Nakayama; Naoto Hamabe; Masahiro Iida; Toshinori Sueyoshi,,vlsisoc2006.txt
-14,2006,paper,Efficient Power Management Strategy of FPGAs Using a Novel Placement Technique,Kostas Siozios; Dimitrios Soudris; Antonios Thanailakis,,vlsisoc2006.txt
+14,2006,paper,Efficient Power Management Strategy of FPGAs Using a Novel Placement Technique,Kostas Siozios; Dimitrios Soudris; Adonios Thanailakis,,vlsisoc2006.txt
 14,2006,paper,High Speed Area Efficient Multi-resolution 2-D 9/7 filter DWT Processor,Senthamaraikannan Raghunath; Syed Mahfuzul Aziz,,vlsisoc2006.txt
 14,2006,paper,A 6.35Mbps 1024-bit RSA crypto coprocessor in a 0.18um CMOS technology,Xue-mi Zhao; Zhiying Wang; Hongyi Lu; Kui Dai,,vlsisoc2006.txt
 14,2006,paper,Tabu Search Based On-Chip Communication Bus Synthesis for Shared Multi-Bus Based Architecture,Sujan Pandey; Nurten Utlu; Manfred Glesner,,vlsisoc2006.txt

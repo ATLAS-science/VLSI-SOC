@@ -20,10 +20,9 @@ intro: >-
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
   Not complete yet: VLSI 81 to VLSI 89 (books of Academic Press and North-Holland, in no bibliographic
-  database), VLSI 95 (printed in one book together with ASP-DAC 95 and CHDL 95; its papers are in the ASP-DAC
-  atlas until they are told apart), the proceedings of 2005 and 2008 (only the later Springer books of revised
-  papers are listed), and the sessions, session chairs, keynotes and tutorials of most years.
-  In VLSI 97 and VLSI-SoC 2009 (not in dblp) some authors are known by name only.
+  database), the proceedings of 2005 and 2008 (only the later Springer books of revised papers are listed),
+  and the sessions, session chairs, keynotes and tutorials of most years.
+  In VLSI 95, VLSI 97 and VLSI-SoC 2009 (not in dblp) some authors are known by name only.
 talks_note: >-
   The keynotes, invited talks, tutorials and panels printed in the proceedings are shown with a label and
   counted apart from the papers; turn them off with the box “talks, panels and session chairs”.

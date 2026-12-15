@@ -21,7 +21,7 @@
 - {n: 5, year: 1989, dates: "August 16-18, 1989", place: "Munich, Germany (as IFIP VLSI 89)", web: "", program: "", checked: true}
 - {n: 6, year: 1991, dates: "August 20-22, 1991", place: "Edinburgh, UK (as IFIP VLSI 91)", web: "https://dblp.org/db/conf/vlsi/vlsi1991.html", program: "vlsisoc1991.txt", checked: true}
 - {n: 7, year: 1993, dates: "September 7-10, 1993", place: "Grenoble, France (as IFIP VLSI 93)", web: "https://dblp.org/db/conf/vlsi/vlsi1993.html", program: "vlsisoc1993.txt", checked: true}
-- {n: 8, year: 1995, dates: "August 29 - September 1, 1995", place: "Chiba, Japan (as IFIP VLSI 95, together with ASP-DAC 95 and CHDL 95)", web: "", program: "", checked: true}
+- {n: 8, year: 1995, dates: "August 29 - September 1, 1995", place: "Chiba, Japan (as IFIP VLSI 95, together with ASP-DAC 95 and CHDL 95)", web: "https://ieeexplore.ieee.org/xpl/conhome/3478/proceeding", program: "vlsisoc1995.txt", checked: true}
 - {n: 9, year: 1997, dates: "August 26-29, 1997", place: "Gramado, Brazil (as IFIP VLSI 97)", web: "https://doi.org/10.1007/978-0-387-35311-1", program: "vlsisoc1997.txt", checked: true}
 - {n: 10, year: 1999, dates: "December 1-4, 1999", place: "Lisbon, Portugal (as IFIP VLSI 99)", web: "https://dblp.org/db/conf/ifip10-5/ifip10-5-1999.html", program: "vlsisoc1999.txt", checked: true}
 - {n: 11, year: 2001, dates: "December 3-5, 2001", place: "Montpellier, France", web: "https://dblp.org/db/conf/ifip10-5/ifip10-5-2001.html", program: "vlsisoc2001.txt", checked: true}

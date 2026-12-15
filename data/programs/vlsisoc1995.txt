@@ -1,0 +1,36 @@
+# VLSI-SoC 1995
+# source: Crossref (https://api.crossref.org/), read 2026-12-15: 25 papers that dblp does not list
+#   Most names are printed with initials only. A person is joined to a dblp person when a dblp record of
+#   1989-2002 has that name together with a co-author of the paper; the others are written by name only.
+# The IEEE book of 1995 holds three conferences held together in Chiba: ASP-DAC 95, CHDL 95 and VLSI 95.
+#   Its records do not say which paper belongs to which conference. The VLSI 95 part is pages 697-856:
+#   the list of VLSI 95 best paper candidates (p. xxii, https://doi.org/10.1109/ASPDAC.1995.486192) names
+#   papers of its sessions V-2 to V-7 on pages 699-791, and the pages before 697 hold the papers of the
+#   ASP-DAC 95 and CHDL 95 candidate lists. Only these 25 papers are shown here.
+# The papers of VLSI 95, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Silicon single-electron transistors on a SIMOX substrate | Katsumi Murase {Katsumi Murase Dblpgjxecec}; Yasuo Takahashi {Yasuo Takahashi Dblphhxdiej}; Akira Fujiwara {Akira Fujiwara Dblpebxdbbc}; M. Nagase; M. Tabe
+Test pattern embedding in sequential circuits through cellular automata | Franco Fummi {Franco Fummi Dblpfaxcaij}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}; Micaela Serra {Micaela Serra Dblpsxmicaelaserra}
+Efficiency comparison of signature monitoring schemes for FSMs | Raphaël Rochet {Raphaël Rochet Dblpcbxeafj}; Régis Leveugle {Régis Leveugle Dblpafxcgjg}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+A state encoding for self-checking finite state machines | Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}; R. Montandon {R. Montandon Dblpdaxbbee}; Fabio Salice {Fabio Salice Dblpgdxffge}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}
+Algebraic error detection: a new approach to concurrent error detection in arithmetic circuits | R. A. Evans {R. A. Evans Dblpbdfxcfea}
+Fast generalized arithmetic and adding transforms | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Chip-Hong Chang {Chip-Hong Chang Dblpjfxbdh}
+An evolution-based technique for local microcode compaction | Imtiaz Ahmad {Imtiaz Ahmad Dblpeexdbad}; Muhammad K. Dhodhi {Muhammad K. Dhodhi Dblphixfgij}; Kassem Saleh {Kassem Saleh Dblpabxdbec}
+Optimum simultaneous placement and binding for bit-slice architectures | Michael Münch {Michael Münch Dblphdxhdj}; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Critical view on the current sensor application for self-timing in VLSI systems | Victor Varshavsky {Victor Varshavsky Dblpcaxiba}; Vyacheslav Marakhovsky {Vyacheslav Marakhovsky Dblphbxfiib}; Rafail Lashevsky {Rafail Lashevsky Dblpebxcggc}
+Design and verification of a self-timed RAM | Lars Skovby Nielsen {Lars Skovby Nielsen Dblphgxehjc}; Jørgen Staunstrup {Jørgen Staunstrup Dblpsxjorgenstaunstrup}
+A profile driven approach for low power synthesis | Srinivas Katkoori {Srinivas Katkoori Dblpabxeabc}; Nand Kumar {Nand Kumar Dblpaixgbhb}; Leo Rader {Leo Rader Dblpibxfdb}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+Low power and very low EMI, high efficiency, high frequency crystal oscillator | Rafael Fried {Rafael Fried Dblpaixbjdf}; Reuven Holzer {Reuven Holzer Dblpfaxccdg}
+A mathematically sound approach to the correct design of hardware | Massimo Bombana {Massimo Bombana Dblpadxdeab}; Roger B. Hughes {Roger B. Hughes Dblpbexhadd}; Gerry Musgrave {Gerry Musgrave Dblpgbxefbi}
+C++ base classes for specification, simulation and partitioning of a hardware/software system | Christoph Weiler {Christoph Weiler Dblpgcxcche}; Udo Kebschull {Udo Kebschull Dblpicxedj}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Fast prototyping for telecom components using a synthesizeable VHDL flexible library | E. Domenis; Enrica Filippi {Enrica Filippi Dblpedxjia}; L. Licciardi {L. Licciardi Dblpaaxedgg}; Maurizio Paolini {Maurizio Paolini Dblphbxeieb}; Maura Turolla {Maura Turolla Dblpijxeagh}; D. Rouquier
+An efficient design environment and algorithms for transport processing FPGA | Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}; Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}
+Finding best cones from random clusters for FPGA package partitioning | Daniel R. Brasen {Daniel R. Brasen Dblpddxhace}; J. P. Hiol {J. P. Hiol Dblpggxbei}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+On variable ordering and decomposition type choice in OKFDDs | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Bernd Becker {Bernd Becker Dblpbxberndbecker}; Andrea Jahnke {Andrea Jahnke Dblpjjxejej}
+Implementation of a recursive real time edge detector using retiming techniques | Lionel Torres {Lionel Torres Dblpgexgjge}; Michel Robert {Michel Robert Dblpcdxgcaj}; El-Bay Bourennane {El-Bay Bourennane Dblpjjxcac}; Michel Paindavoine {Michel Paindavoine Dblpedxcjca}
+Graceful capacity degradation for ultra-large hierarchical memory structures | C. Morganti; T. Chen
+Cellular automata-based collision-free robot path planning | Panagiotis Tzionas {Panagiotis Tzionas Dblpcgxcdf}; Philippos Tsalides {Philippos Tsalides Dblpdexbgca}; Adonios Thanailakis {Adonios Thanailakis Dblptxadoniosthanailakis}
+A systematic generation of fault tolerant systolic arrays based on multiplicated multiple modular redundancy | M. Kaneko; H. Miyauchi
+Wire routing by Lagrangian method | Masahiro Nagamatu {Masahiro Nagamatu Dblpafxbdia}; Shakeel Ismail {Shakeel Ismail Dblpiaxeihh}; R. Shinji; Torao Yanaru {Torao Yanaru Dblpahxdeje}
+A Full Over-the-Cell routing model | Marcelo de Oliveira Johann {Marcelo O. Johann Dblpjxmarceloojohann}; Ricardo Reis {Ricardo Reis Dblprxradaluzreis}
+Routing space estimation and safe assignment for macro cell placement | Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}

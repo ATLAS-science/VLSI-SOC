@@ -52,6 +52,13 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   These 97 papers were added from Crossref. An author there is joined to a dblp person when exactly one
   VLSI-SoC author of the years around it, or exactly one dblp person, has a fitting name; the others are
   shown by name. The other differences are front matter.
+- **VLSI 95** (Chiba) was printed in one IEEE book together with ASP-DAC 95 and CHDL 95
+  (https://ieeexplore.ieee.org/xpl/conhome/3478/proceeding), and its records do not say which paper belongs
+  to which conference. The list of VLSI 95 best paper candidates in the front matter (p. xxii) names papers of
+  the VLSI 95 sessions on pages 699-791, and the pages before 697 hold the papers of the ASP-DAC 95 and CHDL 95
+  lists, so the VLSI 95 part is pages 697-856: 25 papers, added from Crossref. dblp does not list them.
+  Most authors are printed with initials only; an author is joined to a dblp person when a dblp record of the
+  same years has the same author together with a co-author of this paper. 9 are shown by name.
 - **Dates and places**: the dblp and Crossref records of the proceedings; for 1981-1997 the history of the
   conference by Ricardo Reis in the VLSI-SoC 2017 book (https://doi.org/10.1007/978-3-030-15663-3_12).
   They are in [`data/workshops.yaml`](data/workshops.yaml).
@@ -67,9 +74,6 @@ so that every user of dblp gets the fix.
 ## Not in yet
 
 - VLSI 81, 83, 85, 87 and 89: their books (Academic Press, North-Holland) are in no bibliographic database.
-- VLSI 95 (Chiba): its papers were printed in one IEEE book together with ASP-DAC 95 and CHDL 95, and the
-  records do not say which paper belongs to which conference. Until they are told apart they are in the
-  [ASP-DAC atlas](https://github.com/ZeboZebo702/ASP-DAC_atlas).
 - The proceedings of 2005 and 2008 (only the later Springer books are listed). No Springer book of 2022 was found.
 - The sessions and session chairs, and the keynotes, tutorials and panels that are not printed in the proceedings.
 - Affiliations.
