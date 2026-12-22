@@ -1,6 +1,6 @@
 # VLSI-SoC (IFIP VLSI) Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/VLSI-SOC/**
+**Open the atlas: https://atlas-science.github.io/VLSI-SOC/**
 
 A map of the people of **VLSI-SoC, the IFIP/IEEE International Conference on Very Large Scale Integration**:
 the conference of IFIP Working Group 10.5 on the design of chips ("VLSI": very large scale integration, many
@@ -92,7 +92,7 @@ so that every user of dblp gets the fix.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.
